@@ -1,0 +1,19 @@
+# Build output
+/build/
+/app/build/
+/.gradle/
+*.apk
+
+# Signing key — NEVER commit (would let anyone sign fake updates)
+*.keystore
+*.jks
+
+# Generator scratch
+tools/__pycache__/
+tools/gen.log
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+local.properties

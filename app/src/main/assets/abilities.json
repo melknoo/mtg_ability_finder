@@ -1,0 +1,2918 @@
+[
+ {
+  "type": "action",
+  "name_en": "Abandon",
+  "name_de": "Abandon",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Absorb",
+  "name_de": "Absorb",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Activate",
+  "name_de": "Activate",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Adamant",
+  "name_de": "Adamant",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Adapt",
+  "name_de": "Adaptieren 1",
+  "reminder_en": "If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.",
+  "reminder_de": "Falls keine +1/+1-Marken auf dieser Kreatur liegen, lege eine +1/+1-Marke auf sie.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Addendum",
+  "name_de": "Addendum",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Affinity",
+  "name_de": "Affinität zu Artefakten",
+  "reminder_en": "This spell costs {1} less to cast for each artifact you control.",
+  "reminder_de": "Dieser Zauberspruch kostet beim Ausspielen für jedes Artefakt, das du kontrollierst, {1} weniger.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Afflict",
+  "name_de": "Pestilenz 2",
+  "reminder_en": "Whenever this creature becomes blocked, defending player loses 2 life.",
+  "reminder_de": "Immer wenn diese Kreatur geblockt wird, verliert der verteidigende Spieler 2 Lebenspunkte.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Afterlife",
+  "name_de": "Seelenwandlung 1",
+  "reminder_en": "When this creature dies, create a 1/1 white and black Spirit creature token with flying.",
+  "reminder_de": "Wenn diese Kreatur stirbt, erzeuge einen 1/1 weißen und schwarzen Geist-Kreaturenspielstein mit Flugfähigkeit.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Aftermath",
+  "name_de": "Aftermath",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Airbend",
+  "name_de": "Luftbändigen",
+  "reminder_en": "Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.",
+  "reminder_de": "Schicke es ins Exil. Während es im Exil ist, kann sein Besitzer es für {2} statt für seine Manakosten wirken.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Alliance",
+  "name_de": "Alliance",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Amass",
+  "name_de": "wende Aufmarsch 1 an",
+  "reminder_en": "Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.",
+  "reminder_de": "Lege eine +1/+1-Marke auf eine Armee, die du kontrollierst. Falls du keine kontrollierst, erzeuge zuerst einen 0/0 schwarzen Zombie-Armee-Kreaturenspielstein.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Amplify",
+  "name_de": "Amplify",
+  "reminder_en": "As this creature enters, put two +1/+1 counters on it for each Beast card you reveal in your hand.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Annihilator",
+  "name_de": "Vernichter 2",
+  "reminder_en": "Whenever this creature attacks, defending player sacrifices two permanents of their choice.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, opfert der verteidigende Spieler zwei bleibende Karten.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ascend",
+  "name_de": "Aufstieg",
+  "reminder_en": "If you control ten or more permanents, you get the city's blessing for the rest of the game.",
+  "reminder_de": "Falls du zehn oder mehr bleibende Karten kontrollierst, erhältst du für den Rest der Partie den Segen der Stadt.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Assemble",
+  "name_de": "Assemble",
+  "reminder_en": "To assemble a Contraption, put the top card of your Contraption deck face up onto one of your sprockets.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Assist",
+  "name_de": "Assist",
+  "reminder_en": "Another player can pay up to {3} of this spell's cost.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Attach",
+  "name_de": "lege alle Ausrüstung im Spiel an ihn an",
+  "reminder_en": "Control of the Equipment doesn't change.",
+  "reminder_de": "Die Kontrolle über die Ausrüstung ändert sich nicht.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Augment",
+  "name_de": "Augment",
+  "reminder_en": "{2}{W}, Reveal this card from your hand: Combine it with target host. Augment only as a sorcery.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Aura Swap",
+  "name_de": "Aurentausch {2}{U}",
+  "reminder_en": "{2}{U}: Exchange this Aura with an Aura card in your hand.",
+  "reminder_de": "{2}{U}: Tausche diese Aura mit einer Aurakarte von deiner Hand aus.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Awaken",
+  "name_de": "Awaken",
+  "reminder_en": "If you cast this spell for {5}{W}, also put three +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Backup",
+  "name_de": "Hilfestellung 1",
+  "reminder_en": "When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following ability until end of turn.",
+  "reminder_de": "Wenn diese Kreatur ins Spiel kommt, lege eine +1/+1-Marke auf eine Kreatur deiner Wahl. Falls es eine andere Kreatur ist, erhält sie bis zum Ende des Zuges die folgende Fähigkeit.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Banding",
+  "name_de": "Banding",
+  "reminder_en": "Any creatures with banding, and up to one without, can attack in a band. Bands are blocked as a group. If any creatures with banding you control are blocking or being blocked by a creature, you divide that creature's combat damage, not its controller, among any of the creatures it's being blocked by or is blocking.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Bargain",
+  "name_de": "Bargain",
+  "reminder_en": "You may sacrifice an artifact, enchantment, or token as you cast this spell.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Basic landcycling",
+  "name_de": "Standardlandumwandlung {1}{W}",
+  "reminder_en": "{1}{W}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{1}{W}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einem Standardland, zeige es offen vor und nimm es auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Battalion",
+  "name_de": "Battalion",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Battle Cry",
+  "name_de": "Battle Cry",
+  "reminder_en": "Whenever this creature attacks, each other attacking creature gets +1/+0 until end of turn.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Behold",
+  "name_de": "kannst du einen Drachen erblicken",
+  "reminder_en": "You may choose a Dragon you control or reveal a Dragon card from your hand.",
+  "reminder_de": "Du kannst einen Drachen, den du kontrollierst, bestimmen oder eine Drache-Karte aus deiner Hand offen vorzeigen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Bestow",
+  "name_de": "Bestow",
+  "reminder_en": "If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Blight",
+  "name_de": "Zu Beginn deines Endsegments ziehst du eine Karte und wendest Fäulnis 1 an",
+  "reminder_en": "Put a -1/-1 counter on a creature you control.",
+  "reminder_de": "Lege eine -1/-1-Marke auf eine Kreatur, die du kontrollierst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Blitz",
+  "name_de": "Blitz",
+  "reminder_en": "If you cast this spell for its blitz cost, it gains haste and \"When this creature dies, draw a card.\" Sacrifice it at the beginning of the next end step.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Bloodrush",
+  "name_de": "Bloodrush",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Bloodthirst",
+  "name_de": "Bloodthirst",
+  "reminder_en": "If an opponent was dealt damage this turn, this creature enters with three +1/+1 counters on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Boast",
+  "name_de": "Boast",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Bolster",
+  "name_de": "Kräftigung 1",
+  "reminder_en": "Choose a creature with the least toughness among creatures you control and put a +1/+1 counter on it.",
+  "reminder_de": "Lege eine +1/+1-Marke auf eine Kreatur mit der geringsten Widerstandskraft unter den Kreaturen, die du kontrollierst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Bushido",
+  "name_de": "Bushido 1",
+  "reminder_en": "Whenever this creature blocks or becomes blocked, it gets +1/+1 until end of turn.",
+  "reminder_de": "Wenn diese Karte blockt oder geblockt wird, erhält sie +1/+1 bis zum Ende des Zuges.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Buyback",
+  "name_de": "Buyback",
+  "reminder_en": "You may pay an additional {3} as you cast this spell. If you do, put this card into your hand as it resolves.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Cascade",
+  "name_de": "Kaskade",
+  "reminder_en": "When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.",
+  "reminder_de": "Wenn du diesen Zauberspruch spielst, entferne solange die oberste Karte deiner Bibliothek ganz aus dem Spiel, bis du eine Karte aufdeckst, die weniger kostet als dieser und die kein Land ist. Du kannst sie spielen, ohne ihre Manakosten zu bezahlen. Lege die so entfernten Karten in zufälliger Reihenfolge unter deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Cast",
+  "name_de": "Cast",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Casualty",
+  "name_de": "Casualty",
+  "reminder_en": "As you cast this spell, you may sacrifice a creature with power 2 or greater. When you do, copy this spell and you may choose a new target for the copy.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Celebration",
+  "name_de": "Celebration",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Champion",
+  "name_de": "Champion",
+  "reminder_en": "When this creature enters, sacrifice it unless you exile another Elf you control. When this creature leaves the battlefield, that card returns to the battlefield.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Changeling",
+  "name_de": "Wandelwicht",
+  "reminder_en": "This card is every creature type.",
+  "reminder_de": "Diese Karte hat zu jedem Zeitpunkt alle Kreaturentypen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Channel",
+  "name_de": "Channel",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Choose a background",
+  "name_de": "Bestimme einen Hintergrund",
+  "reminder_en": "You can have a Background as a second commander.",
+  "reminder_de": "Du kannst einen Hintergrund als zweiten Kommandeur haben.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Chroma",
+  "name_de": "Chroma",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Cipher",
+  "name_de": "Chiffrieren",
+  "reminder_en": "Then you may exile this spell card encoded on a creature you control. Whenever that creature deals combat damage to a player, its controller may cast a copy of the encoded card without paying its mana cost.",
+  "reminder_de": "Dann kannst du diese Zauberspruchkarte auf eine Kreatur codiert, die du kontrollierst, ins Exil schicken. Immer wenn diese Kreatur einem Spieler Kampfschaden zufügt, kann ihr Beherrscher eine Kopie der codierten Karte wirken, ohne ihre Manakosten zu bezahlen.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Clash",
+  "name_de": "befehde dich mit dem verteidigenden Spieler",
+  "reminder_en": "Each clashing player reveals the top card of their library, then puts that card on their choice of the top or bottom. A player wins if their card had a greater mana value.",
+  "reminder_de": "Jeder Spieler in einer Fehde deckt die oberste Karte seiner Bibliothek auf und legt sie dann auf oder unter seine Bibliothek. Ein Spieler gewinnt die Fehde, falls seine Karte den höheren Manabetrag hat.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Cleave",
+  "name_de": "Abspalten {5}{W}",
+  "reminder_en": "You may cast this spell for its cleave cost. If you do, remove the words in square brackets.",
+  "reminder_de": "Du kannst diesen Zauberspruch für seine Abspaltungskosten wirken. Falls du dies tust, entferne den Text in eckigen Klammern.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Cloak",
+  "name_de": "mische den Haufen und tarne sie dann",
+  "reminder_en": "To cloak a card, put it onto the battlefield face down as a 2/2 creature with ward {2}. Turn it face up any time for its mana cost if it's a creature card.",
+  "reminder_de": "Um eine Karte zu tarnen, bringe sie als eine 2/2 Kreatur mit Abwehr {2} verdeckt ins Spiel. Decke sie zu einem beliebigen Zeitpunkt für ihre Manakosten auf, falls es eine Kreaturenkarte ist.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Cohort",
+  "name_de": "Cohort",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Collect evidence",
+  "name_de": "Beweissicherung 6",
+  "reminder_en": "To pay this bestow cost, pay {R} and exile cards with total mana value 6 or greater from your graveyard.",
+  "reminder_de": "Um diese Göttergabe-Kosten zu bezahlen, bezahle {R} und schicke Karten mit Gesamt-Manabetrag 6 oder mehr aus deinem Friedhof ins Exil.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Commander ninjutsu",
+  "name_de": "Kommandeur-Ninjutsu {U}{B}",
+  "reminder_en": "{U}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand or the command zone tapped and attacking.",
+  "reminder_de": "{U}{B}, bringe einen ungeblockten Angreifer, den du kontrollierst, auf deine Hand zurück: Bringe diese Karte aus deiner Hand oder der Kommandozone getappt und angreifend ins Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Companion",
+  "name_de": "Gefährte — Dein Startdeck enthält nur Karten mit geraden umgewandelten Manakosten",
+  "reminder_en": "If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.",
+  "reminder_de": "Falls du diese Karte als deinen Gefährten erwählt hast, kannst du sie einmal von außerhalb der Partie wirken.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Compleated",
+  "name_de": "Vollendet",
+  "reminder_en": "{G/U/P} can be paid with {G}, {U}, or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.",
+  "reminder_de": "{G/U/P} kann entweder mit {G}, {U} oder 2 Lebenspunkten bezahlt werden. Falls Lebenspunkte bezahlt wurden, kommt dieser Planeswalker mit zwei Loyalitätsmarken weniger ins Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Conjure",
+  "name_de": "Conjure",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Connive",
+  "name_de": "Connive",
+  "reminder_en": "Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Conspire",
+  "name_de": "Verschwören",
+  "reminder_en": "As you cast this spell, you may tap two untapped creatures you control that share a color with it. When you do, copy it and you may choose a new target for the copy.",
+  "reminder_de": "Sowie du diesen Zauberspruch spielst, kannst du zwei ungetappte Kreaturen tappen, die du kontrollierst und die mindestens eine Farbe mit dem Zauberspruch gemeinsam haben. Wenn du das tust, kopiere den Zauberspruch; du kannst für die Kopie ein neues Ziel bestimmen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Constellation",
+  "name_de": "Constellation",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Converge",
+  "name_de": "Converge",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Convert",
+  "name_de": "Convert",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Convoke",
+  "name_de": "Convoke",
+  "reminder_en": "Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Corrupted",
+  "name_de": "Corrupted",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Council's dilemma",
+  "name_de": "Council's dilemma",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Counter",
+  "name_de": "Counter",
+  "reminder_en": "For example, if that spell's mana cost is {3}{U}{U}, X is 5.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Coven",
+  "name_de": "Coven",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Covercast",
+  "name_de": "Covercast",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Craft",
+  "name_de": "Craft",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Create",
+  "name_de": "Create",
+  "reminder_en": "It can't be blocked except by creatures with flying or reach.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Crew",
+  "name_de": "Bemannen 4",
+  "reminder_en": "Tap any number of creatures you control with total power 4 or more: This Vehicle becomes an artifact creature until end of turn.",
+  "reminder_de": "Tappe eine beliebige Anzahl an Kreaturen, die du kontrollierst und die zusammen Stärke 4 oder mehr haben: Dieses Fahrzeug wird bis zum Ende des Zuges zu einer Artefaktkreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Cumulative upkeep",
+  "name_de": "Cumulative upkeep",
+  "reminder_en": "At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Cycling",
+  "name_de": "Cycling",
+  "reminder_en": "{2}, Discard this card: Draw a card.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Dash",
+  "name_de": "Sturmangriff {2}{B}",
+  "reminder_en": "You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.",
+  "reminder_de": "Du kannst diesen Zauberspruch für seine Sturmangriff-Kosten wirken. Falls du dies tust, erhält die Kreatur Eile und kehrt zu Beginn des nächsten Endsegments aus dem Spiel auf die Hand ihres Besitzers zurück.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Daybound",
+  "name_de": "Daybound",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Deathtouch",
+  "name_de": "Todesberührung",
+  "reminder_en": "Any amount of damage this deals to a creature is enough to destroy it.",
+  "reminder_de": "Jeglicher Schaden, den dies einer Kreatur zufügt, reicht aus, um sie zu zerstören.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Decayed",
+  "name_de": "Verwesung",
+  "reminder_en": "This creature can't block. When it attacks, sacrifice it at end of combat.",
+  "reminder_de": "Diese Kreatur kann nicht blocken. Wenn sie angreift, opfere sie am Ende des Kampfes.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Defender",
+  "name_de": "Verteidiger",
+  "reminder_en": "This creature can't attack.",
+  "reminder_de": "Diese Kreatur kann nicht angreifen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Delirium",
+  "name_de": "solange dein Friedhof vier oder mehr unterschiedlichen Kartentypen enthält",
+  "reminder_en": "A creature with menace can't be blocked except by two or more creatures.",
+  "reminder_de": "Eine Kreatur mit Bedrohlichkeit kann nicht geblockt werden, außer von zwei oder mehr Kreaturen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Delve",
+  "name_de": "Ausgraben",
+  "reminder_en": "Each card you exile from your graveyard while casting this spell pays for {1}.",
+  "reminder_de": "Du kannst eine beliebige Anzahl von Karten aus deinem Friedhof ganz aus dem Spiel entfernen, sowie du diesen Zauber spielst. Er kostet beim Ausspielen für jede auf diese Weise ganz aus dem Spiel entfernte Karte {1} weniger.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Demonstrate",
+  "name_de": "Demonstrieren",
+  "reminder_en": "When you cast this spell, you may copy it. If you do, choose an opponent to also copy it. Players may choose new targets for their copies.",
+  "reminder_de": "Wenn du diesen Zauberspruch wirkst, kannst du ihn kopieren. Falls du dies tust, bestimme einen Gegner, der ihn ebenfalls kopiert. Spieler können neue Ziele für ihre Kopien bestimmen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Descend",
+  "name_de": "Descend",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Desertwalk",
+  "name_de": "Wüstentarnung",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a Desert.",
+  "reminder_de": "Diese Kreatur kann nicht geblockt werden, solange der verteidigende Spieler eine Wüste kontrolliert.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Destroy",
+  "name_de": "Destroy",
+  "reminder_en": "A creature with islandwalk can't be blocked as long as defending player controls an Island.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Detain",
+  "name_de": "Detain",
+  "reminder_en": "Until your next turn, those permanents can't attack or block and their activated abilities can't be activated.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Dethrone",
+  "name_de": "Dethrone",
+  "reminder_en": "Whenever this creature attacks the player with the most life or tied for most life, put a +1/+1 counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Devoid",
+  "name_de": "Devoid",
+  "reminder_en": "This card has no color.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Devour",
+  "name_de": "Verschlingen 2",
+  "reminder_en": "As this creature enters, you may sacrifice any number of creatures. It enters with twice that many +1/+1 counters on it.",
+  "reminder_de": "Sowie diese Karte ins Spiel kommt, kannst du eine beliebige Anzahl an Kreaturen opfern. Diese Kreatur kommt mit doppelt so vielen +1/+1-Marken ins Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Disappear",
+  "name_de": "Disappear",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Discard",
+  "name_de": "Discard",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Discover",
+  "name_de": "Discover",
+  "reminder_en": "Exile cards from the top of your library until you exile a nonland card with mana value 5 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Disguise",
+  "name_de": "Verkleidung {W}",
+  "reminder_en": "You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.",
+  "reminder_de": "Du kannst diese Karte verdeckt für {3} als eine 2/2 Kreatur mit Abwehr {2} wirken. Decke sie zu einem beliebigen Zeitpunkt für ihre Verkleidungskosten auf.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Disturb",
+  "name_de": "Disturb",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Doctor's companion",
+  "name_de": "Begleiter des Doctors",
+  "reminder_en": "You can have two commanders if the other is the Doctor.",
+  "reminder_de": "Du kannst zwei Kommandeure haben, falls der andere der Doctor ist.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Domain",
+  "name_de": "Domain",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Double",
+  "name_de": "Doppelschlag",
+  "reminder_en": "This creature deals both first-strike and regular combat damage.",
+  "reminder_de": "Diese Kreatur fügt sowohl Erstschlags- als auch regulären Schaden zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Double agenda",
+  "name_de": "Double agenda",
+  "reminder_en": "Start the game with this conspiracy face down in the command zone and secretly choose two different card names. You may turn this conspiracy face up any time and reveal those names.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Double strike",
+  "name_de": "Doppelschlag",
+  "reminder_en": "This creature deals both first-strike and regular combat damage.",
+  "reminder_de": "Diese Kreatur fügt sowohl Erstschlags- als auch regulären Schaden zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Double team",
+  "name_de": "Double team",
+  "reminder_en": "When this creature attacks, conjure a duplicate into your hand, then both of them perpetually lose double team.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Dredge",
+  "name_de": "Ausgraben 3",
+  "reminder_en": "If you would draw a card, you may mill three cards instead. If you do, return this card from your graveyard to your hand.",
+  "reminder_de": "Falls du eine Karte ziehen würdest, kannst du stattdessen genau drei Karten oben von deiner Bibliothek auf deinen Friedhof legen. Falls du dies tust, bringe diese Karte aus deinem Friedhof auf deine Hand zurück. Ziehe sonst eine Karte.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Earthbend",
+  "name_de": "Erdbändigen",
+  "reminder_en": "Target land you control becomes a 0/0 creature with haste that's still a land. Put three +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.",
+  "reminder_de": "Ein Land deiner Wahl, das du kontrollierst, wird zu einer 0/0 Kreatur mit Eile. Es ist immer noch ein Land. Lege drei +1/+1-Marken darauf. Wenn es stirbt oder ins Exil geschickt wird, bringe es getappt ins Spiel zurück.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Echo",
+  "name_de": "Echo",
+  "reminder_en": "At the beginning of your upkeep, if this came under your control since the beginning of your last upkeep, sacrifice it unless you pay its echo cost.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Eerie",
+  "name_de": "Eerie",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Embalm",
+  "name_de": "Einbalsamieren {5}{W}",
+  "reminder_en": "{5}{W}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a white Zombie Angel with no mana cost. Embalm only as a sorcery.",
+  "reminder_de": "{5}{W}, schicke diese Karte aus deinem Friedhof ins Exil: Erzeuge einen Spielstein, der eine Kopie von ihr ist, außer dass er ein weißer Zombie-Engel ohne Manakosten ist. Spiele Einbalsamieren wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Emerge",
+  "name_de": "Auftauchen {6}{B}",
+  "reminder_en": "You may cast this spell by sacrificing a creature and paying the emerge cost reduced by that creature's mana value.",
+  "reminder_de": "Du kannst diesen Zauberspruch wirken, indem du eine Kreatur opferst und die Auftauchen-Kosten bezahlst, abzüglich der umgewandelten Manakosten der geopferten Kreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Eminence",
+  "name_de": "Eminence",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Enchant",
+  "name_de": "Enchant",
+  "reminder_en": "Target a creature as you cast this. This card enters attached to that creature.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Encore",
+  "name_de": "Zugabe {5}{W}",
+  "reminder_en": "{5}{W}, Exile this card from your graveyard: For each opponent, create a token copy that attacks that opponent this turn if able. They gain haste. Sacrifice them at the beginning of the next end step. Activate only as a sorcery.",
+  "reminder_de": "{5}{W}, schicke diese Karte aus deinem Friedhof ins Exil: Erzeuge für jeden Gegner eine Spielstein-Kopie, die ihn in diesem Zug angreift, falls möglich. Die Spielsteine erhalten Eile. Opfere sie zu Beginn des nächsten Endsegments. Aktiviere Zugabe wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Endure",
+  "name_de": "Endure",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Enlist",
+  "name_de": "Abkommandieren",
+  "reminder_en": "As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature's until end of turn.",
+  "reminder_de": "Sowie diese Kreatur angreift, kannst du eine nicht angreifende Kreatur ohne Einsatzverzögerung, die du kontrollierst, tappen. Wenn du dies tust, addiere ihre Stärke bis zum Ende des Zuges zur Stärke dieser Kreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Enrage",
+  "name_de": "Enrage",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Entwine",
+  "name_de": "Verflechtung {1}",
+  "reminder_en": "Choose both if you pay the entwine cost.",
+  "reminder_de": "Bestimme beides, falls du die Verflechtungskosten bezahlst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Epic",
+  "name_de": "Episch",
+  "reminder_en": "For the rest of the game, you can't cast spells. At the beginning of each of your upkeeps, copy this spell except for its epic ability.",
+  "reminder_de": "Für den Rest des Spiels kannst du keine Zaubersprüche spielen. Kopiere zu Beginn jedes deiner Versorgungssegmente diesen Zauberspruch außer seiner epischen Fähigkeit.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Equip",
+  "name_de": "Equip",
+  "reminder_en": "{4}: Attach to target creature you control. Equip only as a sorcery.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Escalate",
+  "name_de": "Eskalieren {2}",
+  "reminder_en": "Pay this cost for each mode chosen beyond the first.",
+  "reminder_de": "Bezahle diese Kosten für jeden gewählten Modus außer dem ersten.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Escape",
+  "name_de": "Escape",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Eternalize",
+  "name_de": "Verewigen {3}{W}{W}",
+  "reminder_en": "{3}{W}{W}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Cat with no mana cost. Eternalize only as a sorcery.",
+  "reminder_de": "{3}{W}{W}, schicke diese Karte aus deinem Friedhof ins Exil: Erzeuge einen Spielstein, der eine Kopie von ihr ist, außer dass er eine 4/4 schwarze Zombie-Katze ohne Manakosten ist. Spiele Verewigen wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Evoke",
+  "name_de": "Herbeirufen {W}",
+  "reminder_en": "You may cast this spell for its evoke cost. If you do, it's sacrificed when it enters.",
+  "reminder_de": "Du kannst diesen Zauber für seine Herbeirufungskosten spielen. Falls du das tust, wird die Kreatur geopfert, wenn sie ins Spiel kommt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Evolve",
+  "name_de": "Evolve",
+  "reminder_en": "Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Exalted",
+  "name_de": "Edelmut",
+  "reminder_en": "Whenever a creature you control attacks alone, that creature gets +1/+1 until end of turn.",
+  "reminder_de": "Immer wenn eine Kreatur, die du kontrollierst, alleine angreift, erhält diese Kreatur +1/+1 bis zum Ende des Zuges.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Exchange",
+  "name_de": "Exchange",
+  "reminder_en": "This effect lasts indefinitely.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Exert",
+  "name_de": "sowie er angreift",
+  "reminder_en": "It won't untap during your next untap step.",
+  "reminder_de": "Eine erschöpfte Kreatur enttappt nicht während deines nächsten Enttappsegments.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Exhaust",
+  "name_de": "Exhaust",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Exile",
+  "name_de": "Exile",
+  "reminder_en": "At the beginning of its controller's upkeep, that player puts an age counter on it, then sacrifices it unless they pay its upkeep cost for each age counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Exploit",
+  "name_de": "Ausschlachten",
+  "reminder_en": "When this creature enters, you may sacrifice a creature.",
+  "reminder_de": "Wenn diese Kreatur ins Spiel kommt, kannst du eine Kreatur opfern.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Explore",
+  "name_de": "Erkunden",
+  "reminder_en": "Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on this creature, then put the card back or put it into your graveyard.",
+  "reminder_de": "Decke die oberste Karte deiner Bibliothek auf. Falls die Karte ein Land ist, nimm sie auf deine Hand. Lege sonst eine +1/+1-Marke auf diese Kreatur und lege dann die Karte zurück oder auf deinen Friedhof.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Extort",
+  "name_de": "Extort",
+  "reminder_en": "Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain that much life.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Fabricate",
+  "name_de": "Fabrizieren 2",
+  "reminder_en": "When this creature enters, put two +1/+1 counters on it or create two 1/1 colorless Servo artifact creature tokens.",
+  "reminder_de": "Wenn diese Kreatur ins Spiel kommt, lege zwei +1/+1-Marken auf sie oder erzeuge zwei 1/1 farblose Servo-Artefaktkreaturenspielsteine.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Fading",
+  "name_de": "Fading",
+  "reminder_en": "This creature enters with four fade counters on it. At the beginning of your upkeep, remove a fade counter from it. If you can't, sacrifice it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Fateful hour",
+  "name_de": "Fateful hour",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Fateseal",
+  "name_de": "dann mache Schicksal besiegeln 2",
+  "reminder_en": "To fateseal 2, look at the top two cards of an opponent's library, then put any number of them on the bottom of that player's library and the rest on top in any order.",
+  "reminder_de": "Betrachte die obersten zwei Karten der Bibliothek eines deiner Gegner, lege dann eine beliebige Anzahl davon in beliebiger Reihenfolge unter seine Bibliothek und den Rest oben darauf.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Fathomless descent",
+  "name_de": "Fathomless descent",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Fear",
+  "name_de": "Fear",
+  "reminder_en": "This creature can't be blocked except by artifact creatures and/or black creatures.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Ferocious",
+  "name_de": "Ferocious",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Fight",
+  "name_de": "Kämpfen",
+  "reminder_en": "Each deals damage equal to its power to the other.",
+  "reminder_de": "Jede fügt der anderen Schadenspunkte in Höhe ihrer Stärke zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Firebend",
+  "name_de": "Feuerbändigen",
+  "reminder_en": "Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, erzeuge {RR}. Bis zum Ende des Kampfes verlierst du dieses Mana nicht.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Firebending",
+  "name_de": "Feuerbändigen 2",
+  "reminder_en": "Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, erzeuge {RR}. Bis zum Ende des Kampfes verlierst du dieses Mana nicht.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "First strike",
+  "name_de": "Erstschlag",
+  "reminder_en": "This creature deals combat damage before creatures without first strike.",
+  "reminder_de": "Diese Kreatur fügt Kampfschaden vor Kreaturen ohne Erstschlag zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Flanking",
+  "name_de": "Flanking",
+  "reminder_en": "Whenever a creature without flanking blocks this creature, the blocking creature gets -1/-1 until end of turn.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Flash",
+  "name_de": "Aufblitzen",
+  "reminder_en": "You may cast this spell any time you could cast an instant.",
+  "reminder_de": "Du kannst diesen Zauberspruch zu jedem Zeitpunkt wirken, zu dem du einen Spontanzauber wirken könntest.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Flashback",
+  "name_de": "Rückblende {9}{W}{W}{W}",
+  "reminder_en": "You may cast this card from your graveyard for its flashback cost. Then exile it.",
+  "reminder_de": "Du kannst diese Karte aus deinem Friedhof für ihre Rückblendekosten spielen. Entferne sie dann ganz aus dem Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Flurry",
+  "name_de": "Flurry",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Flying",
+  "name_de": "Fliegend",
+  "reminder_en": "This creature can't be blocked except by creatures with flying or reach.",
+  "reminder_de": "Diese Kreatur kann nur von Kreaturen mit Flugfähigkeit oder Reichweite geblockt werden.",
+  "aliases": [
+   "fly"
+  ]
+ },
+ {
+  "type": "action",
+  "name_en": "Food",
+  "name_de": "erzeuge einen Speise-Spielstein",
+  "reminder_en": "It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\"",
+  "reminder_de": "Er ist ein Artefakt mit „{2}, {T}, opfere dieses Artefakt: Du erhältst 3 Lebenspunkte dazu.\"",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "For Mirrodin!",
+  "name_de": "Für Mirrodin",
+  "reminder_en": "When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.",
+  "reminder_de": "Wenn diese Ausrüstung ins Spiel kommt, erzeuge einen 2/2 roten Rebell-Kreaturenspielstein und lege sie dann an ihn an.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Forage",
+  "name_de": "um diesen Zauberspruch zu wirken",
+  "reminder_en": "To forage, exile three cards from your graveyard or sacrifice a Food.",
+  "reminder_de": "Um zu hamstern, schicke drei Karten aus deinem Friedhof ins Exil oder opfere eine Speise.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Forecast",
+  "name_de": "Forecast",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Forestcycling",
+  "name_de": "Forestcycling",
+  "reminder_en": "{2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Forestwalk",
+  "name_de": "Forestwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a Forest.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Foretell",
+  "name_de": "Vorherbestimmung {1}{W}",
+  "reminder_en": "During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.",
+  "reminder_de": "Während deines Zuges kannst du {2} bezahlen und diese Karte aus deiner Hand verdeckt ins Exil schicken. Wirke sie in einem späteren Zug für ihre Vorherbestimmungskosten.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Formidable",
+  "name_de": "Formidable",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Fortify",
+  "name_de": "Befestigen {3}",
+  "reminder_en": "{3}: Attach to target land you control. Fortify only as a sorcery. This card enters unattached and stays on the battlefield if the land leaves.",
+  "reminder_de": "{3}: Lege diese Karte an ein Land deiner Wahl an, das du kontrollierst. Spiele Befestigen wie eine Hexerei. Diese Karte kommt gelöst ins Spiel und bleibt im Spiel, falls das Land das Spiel verlässt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Freerunning",
+  "name_de": "Parkour {1}{W}",
+  "reminder_en": "You may cast this spell for its freerunning cost if you dealt combat damage to a player this turn with an Assassin or commander.",
+  "reminder_de": "Du kannst diesen Zauberspruch für seine Parkour-Kosten wirken, falls du in diesem Zug einem Spieler mit einem Assassinen oder einem Commander Kampfschaden zugefügt hast.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Frenzy",
+  "name_de": "Frenzy",
+  "reminder_en": "Whenever this creature attacks and isn't blocked, it gets +2/+0 until end of turn.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Friends forever",
+  "name_de": "Friends forever",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Fuse",
+  "name_de": "Fuse",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Gift",
+  "name_de": "Verschenke eine Speise",
+  "reminder_en": "You may promise an opponent a gift as you cast this spell. If you do, they create a Food token before its other effects. It's an artifact with \"{2}, {T}, Sacrifice this token: You gain 3 life.\"",
+  "reminder_de": "Du kannst einem Gegner ein Geschenk versprechen, sowie du diesen Zauberspruch wirkst. Falls du dies tust, erzeugt er vor dessen anderen Effekten einen Speise-Spielstein. Er ist ein Artefakt mit „{2}, {T}, opfere dieses Artefakt: Du erhältst 3 Lebenspunkte dazu.\"",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Goad",
+  "name_de": "Goad",
+  "reminder_en": "Until your next turn, that creature attacks each combat if able and attacks a player other than you if able.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Graft",
+  "name_de": "Pfropfen 2",
+  "reminder_en": "This creature enters with two +1/+1 counters on it. Whenever another creature enters, you may move a +1/+1 counter from this creature onto it.",
+  "reminder_de": "Diese Kreatur kommt mit zwei +1/+1-Marken ins Spiel. Immer wenn eine andere Kreatur ins Spiel kommt, kannst du eine +1/+1-Marke von dieser Kreatur auf die neue Kreatur bewegen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Grandeur",
+  "name_de": "Grandeur",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Gravestorm",
+  "name_de": "Gräbersturm",
+  "reminder_en": "When you cast this spell, copy it for each permanent put into a graveyard this turn. You may choose new targets for the copies.",
+  "reminder_de": "Wenn du diesen Zauberspruch spielst, kopiere ihn einmal für jede bleibende Karte, die in diesem Zug auf einen Friedhof gelegt wurde. Du kannst neue Ziele für die Kopien bestimmen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Harmonize",
+  "name_de": "Harmonisieren {5}{U}",
+  "reminder_en": "You may cast this card from your graveyard for its harmonize cost. You may tap a creature you control to reduce that cost by {X}, where X is its power. Then exile this spell.",
+  "reminder_de": "Du kannst diese Karte aus deinem Friedhof für ihre Harmonisieren-Kosten wirken. Du kannst eine Kreatur, die du kontrollierst, tappen, um jene Kosten um {X} zu reduzieren, wobei X gleich ihrer Stärke ist. Schicke diesen Zauberspruch dann ins Exil.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Harness",
+  "name_de": "Harness",
+  "reminder_en": "Once harnessed, its Origin ability is active.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Haste",
+  "name_de": "Eile",
+  "reminder_en": "This creature can attack and tap as soon as it comes under your control.",
+  "reminder_de": "Diese Kreatur kann angreifen und tappen, sobald sie unter deine Kontrolle kommt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Haunt",
+  "name_de": "Spuk",
+  "reminder_en": "When this creature dies, exile it haunting target creature.",
+  "reminder_de": "Wenn diese Karte aus dem Spiel auf einen Friedhof gelegt wird, entferne sie ganz aus dem Spiel, so dass sie bei einer Kreatur deiner Wahl spukt.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Heist",
+  "name_de": "Heist",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Hellbent",
+  "name_de": "solange du keine Karten auf deiner Hand hast",
+  "reminder_en": "It can block or be blocked by only creatures with shadow.",
+  "reminder_de": "Sie kann nur Kreaturen mit Irrealität blocken und nur von ihnen geblockt werden.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Hero's Reward",
+  "name_de": "Hero's Reward",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Heroic",
+  "name_de": "Heroic",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Hexproof",
+  "name_de": "Fluchsicher",
+  "reminder_en": "This creature can't be the target of spells or abilities your opponents control.",
+  "reminder_de": "Diese Kreatur kann nicht das Ziel von Zaubersprüchen oder Fähigkeiten sein, die deine Gegner kontrollieren.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Hexproof from",
+  "name_de": "Hexproof from",
+  "reminder_en": "This creature can't be the target of black spells or abilities your opponents control.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Hidden agenda",
+  "name_de": "Hidden agenda",
+  "reminder_en": "Start the game with this conspiracy face down in the command zone and secretly choose a card name. You may turn this conspiracy face up any time and reveal that name.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Hideaway",
+  "name_de": "Refugium",
+  "reminder_en": "When this land enters, look at the top four cards of your library, exile one face down, then put the rest on the bottom in a random order.",
+  "reminder_de": "Dieses Land kommt getappt ins Spiel. Wenn dies geschieht, schaue dir die obersten vier Karten deiner Bibliothek an, entferne eine davon verdeckt ganz aus dem Spiel und lege den Rest unter deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Horsemanship",
+  "name_de": "Horsemanship",
+  "reminder_en": "This creature can't be blocked except by creatures with horsemanship.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Impending",
+  "name_de": "Unheilsdrohend 4 — {2}{W}{W}",
+  "reminder_en": "If you cast this spell for its impending cost, it enters with four time counters and isn't a creature until the last is removed. At the beginning of your end step, remove a time counter from it.",
+  "reminder_de": "Falls du diesen Zauberspruch für seine Unheilsdrohend-Kosten wirkst, kommt er mit vier Zeitmarken ins Spiel und ist keine Kreatur, bis die letzte entfernt wurde. Entferne zu Beginn deines Endsegments eine Zeitmarke davon.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Imprint",
+  "name_de": "Imprint",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Improvise",
+  "name_de": "Improvise",
+  "reminder_en": "Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Incorporate",
+  "name_de": "Incorporate",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Increment",
+  "name_de": "Inkrement",
+  "reminder_en": "Whenever you cast a spell, if the amount of mana you spent is greater than this creature's power or toughness, put a +1/+1 counter on this creature.",
+  "reminder_de": "Immer wenn du einen Zauberspruch wirkst und falls die Menge Mana, die du ausgegeben hast, größer ist als die Stärke oder Widerstandskraft dieser Kreatur, lege eine +1/+1-Marke auf diese Kreatur.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Incubate",
+  "name_de": "wende Inkubieren 3 an",
+  "reminder_en": "Create an Incubator token with three +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.",
+  "reminder_de": "Erzeuge einen Inkubator-Spielstein mit drei +1/+1-Marken und „{2}: Transformiere dieses Artefakt.\" Er transformiert in eine 0/0 Phyrexianer-Artefaktkreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Indestructible",
+  "name_de": "Unzerstörbar",
+  "reminder_en": "Effects that say \"destroy\" don't destroy this artifact.",
+  "reminder_de": "Effekte, die „zerstören\", zerstören dieses Land nicht.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Infect",
+  "name_de": "Infizieren",
+  "reminder_en": "This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.",
+  "reminder_de": "Diese Kreatur fügt Schaden in Form von -1/-1-Marken für Kreaturen und von Giftmarken für Spieler zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Infusion",
+  "name_de": "Infusion",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ingest",
+  "name_de": "Ingest",
+  "reminder_en": "Whenever this creature deals combat damage to a player, that player exiles the top card of their library.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Inspired",
+  "name_de": "Inspired",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Intensity",
+  "name_de": "Intensity",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Intimidate",
+  "name_de": "Einschüchtern",
+  "reminder_en": "This creature can't be blocked except by artifact creatures and/or creatures that share a color with it.",
+  "reminder_de": "Diese Kreatur kann außer von Artefaktkreaturen und/oder Kreaturen, mit denen sie eine Farbe gemeinsam hat, nicht geblockt werden.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Investigate",
+  "name_de": "stelle Nachforschungen an",
+  "reminder_en": "Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\"",
+  "reminder_de": "Bringe einen farblosen Hinweis-Artefaktspielstein mit „{2}, opfere dieses Artefakt: Ziehe eine Karte\" ins Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Islandcycling",
+  "name_de": "Inselumwandlung {2}",
+  "reminder_en": "{2}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{2}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Inselkarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Islandwalk",
+  "name_de": "Islandwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls an Island.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Job select",
+  "name_de": "Auftragsauswahl",
+  "reminder_en": "When this Equipment enters, create a 1/1 colorless Hero creature token, then attach this to it.",
+  "reminder_de": "Wenn diese Ausrüstung ins Spiel kommt, erzeuge einen 1/1 farblosen Held-Kreaturenspielstein und lege sie dann an ihn an.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Join forces",
+  "name_de": "Join forces",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Jump-start",
+  "name_de": "Katalyse",
+  "reminder_en": "You may cast this card from your graveyard by discarding a card in addition to paying its other costs. Then exile this card.",
+  "reminder_de": "Du kannst diese Karte aus deinem Friedhof wirken, indem du zusätzlich zu ihren anderen Kosten eine Karte abwirfst. Schicke sie danach ins Exil.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Kicker",
+  "name_de": "Bonus {2}",
+  "reminder_en": "You may pay an additional {2} as you cast this spell.",
+  "reminder_de": "Du kannst zusätzlich {2} bezahlen, wenn Du diesen Zauberspruch spielst.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Kinfall",
+  "name_de": "Kinfall",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Kinship",
+  "name_de": "Kinship",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Landcycling",
+  "name_de": "Standardlandumwandlung {1}{W}",
+  "reminder_en": "{1}{W}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{1}{W}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einem Standardland, zeige es offen vor und nimm es auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Landfall",
+  "name_de": "Landfall",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Landship",
+  "name_de": "Landship",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Landwalk",
+  "name_de": "Landwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a legendary land.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Learn",
+  "name_de": "Lerne eine Lektion",
+  "reminder_en": "You may reveal a Lesson card you own from outside the game and put it into your hand, or discard a card to draw a card.",
+  "reminder_de": "Du kannst eine Lektion-Karte von außerhalb der Partie, die du besitzt, offen vorzeigen und auf deine Hand nehmen, oder eine Karte abwerfen und dann eine Karte ziehen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Legacy",
+  "name_de": "Legacy",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Legendary landwalk",
+  "name_de": "Legendary landwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a legendary land.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Level Up",
+  "name_de": "Stufe aufsteigen {2}",
+  "reminder_en": "{2}: Put a level counter on this. Level up only as a sorcery.",
+  "reminder_de": "{2}: Lege eine Stufenmarke auf diese Karte. Spiele Stufe aufsteigen wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Lieutenant",
+  "name_de": "Lieutenant",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Lifelink",
+  "name_de": "Lebensverknüpfung",
+  "reminder_en": "Damage dealt by this creature also causes you to gain that much life.",
+  "reminder_de": "Schaden, der von dieser Kreatur zugefügt wird, bewirkt auch, dass du so viele Lebenspunkte dazubekommst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Living metal",
+  "name_de": "Living metal",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Living weapon",
+  "name_de": "Lebende Waffe",
+  "reminder_en": "When this Equipment enters, create a 0/0 black Phyrexian Germ creature token, then attach this to it.",
+  "reminder_de": "Wenn diese Ausrüstung ins Spiel kommt, bringe einen 0/0 schwarzen Keim-Kreaturenspielstein ins Spiel und lege sie dann an ihn an.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Madness",
+  "name_de": "Wahnsinn {W}",
+  "reminder_en": "If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.",
+  "reminder_de": "Du kannst diese Karte zu dem Zeitpunkt, an dem du sie aus deiner Hand abwirfst, für ihre Wahnsinn-Kosten spielen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Magecraft",
+  "name_de": "Magecraft",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Manifest",
+  "name_de": "Manifestiere die oberste Karte deiner Bibliothek",
+  "reminder_en": "Put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it's a creature card.",
+  "reminder_de": "Bringe sie als eine 2/2 Kreatur verdeckt ins Spiel. Decke sie zu einem beliebigen Zeitpunkt für ihre Manakosten auf, falls es eine Kreaturenkarte ist.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Manifest dread",
+  "name_de": "manifestiere das Grauen zweimal",
+  "reminder_en": "To manifest dread, look at the top two cards of your library. Put one onto the battlefield face down as a 2/2 creature and the other into your graveyard. Turn it face up any time for its mana cost if it's a creature card.",
+  "reminder_de": "Um das Grauen zu manifestieren, schaue dir die obersten zwei Karten deiner Bibliothek an. Lege eine davon auf deinen Friedhof und bringe die andere als eine 2/2 Kreatur verdeckt ins Spiel. Decke sie zu einem beliebigen Zeitpunkt für ihre Manakosten auf, falls es eine Kreaturenkarte ist.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Max speed",
+  "name_de": "Max speed",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mayhem",
+  "name_de": "Mayhem",
+  "reminder_en": "You may cast this card from your graveyard for {2}{U} if you discarded it this turn. Timing rules still apply.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Megamorph",
+  "name_de": "Megamorph {4}{W}",
+  "reminder_en": "You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its megamorph cost and put a +1/+1 counter on it.",
+  "reminder_de": "Du kannst diese Karte verdeckt für {3} als eine 2/2 Kreatur wirken. Decke sie zu einem beliebigen Zeitpunkt für ihre Megamorph-Kosten auf und lege eine +1/+1-Marke auf sie.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Meld",
+  "name_de": "Meld",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Melee",
+  "name_de": "Melee",
+  "reminder_en": "Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you attacked this combat.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Menace",
+  "name_de": "Bedrohlich",
+  "reminder_en": "This creature can't be blocked except by two or more creatures.",
+  "reminder_de": "Diese Kreatur kann nicht geblockt werden, außer von zwei oder mehr Kreaturen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mentor",
+  "name_de": "Mentor",
+  "reminder_en": "Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, lege eine +1/+1-Marke auf eine angreifende Kreatur deiner Wahl, deren Stärke niedriger ist.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Metalcraft",
+  "name_de": "Metalcraft",
+  "reminder_en": "An artifact with shroud can't be the target of spells or abilities.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Mill",
+  "name_de": "Mill",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Miracle",
+  "name_de": "Mirakulum {W}",
+  "reminder_en": "You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.",
+  "reminder_de": "Du kannst diese Karte zu ihren Mirakulum-Kosten wirken, wenn du sie ziehst, falls es die erste Karte ist, die du in diesem Zug gezogen hast.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mobilize",
+  "name_de": "Mobilisieren 3",
+  "reminder_en": "Whenever this creature attacks, create three tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, erzeuge drei getappte und angreifende 1/1 rote Krieger-Kreaturenspielsteine. Opfere die Spielsteine zu Beginn des nächsten Endsegments.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Modular",
+  "name_de": "Bausteine 3",
+  "reminder_en": "This creature enters with three +1/+1 counters on it. When it dies, you may put its +1/+1 counters on target artifact creature.",
+  "reminder_de": "Diese Karte kommt mit drei +1/+1-Marken ins Spiel. Wenn sie auf einen Friedhof gelegt wird, kannst du ihre +1/+1-Marken auf eine Artefaktkreatur deiner Wahl legen.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Monstrosity",
+  "name_de": "Monstrosity",
+  "reminder_en": "If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Morbid",
+  "name_de": "Morbid",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "More Than Meets the Eye",
+  "name_de": "More Than Meets the Eye",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Morph",
+  "name_de": "Morph",
+  "reminder_en": "You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mountaincycling",
+  "name_de": "Gebirgsumwandlung {2}",
+  "reminder_en": "{2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{2}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Gebirgekarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mountainwalk",
+  "name_de": "Mountainwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a Mountain.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Multikicker",
+  "name_de": "Multikicker",
+  "reminder_en": "You may pay an additional {1} any number of times as you cast this spell.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Mutate",
+  "name_de": "Mutation {1}{B}{G}{U}",
+  "reminder_en": "If you cast this spell for its mutate cost, put it over or under target non-Human creature you own. They mutate into the creature on top plus all abilities from under it.",
+  "reminder_de": "Falls du diesen Zauberspruch für seine Mutationskosten wirkst, lege ihn auf oder unter eine Nicht-Mensch-Kreatur deiner Wahl, die du besitzt. Sie mutieren zur oben liegenden Kreatur, die zusätzlich alle Fähigkeiten der darunter liegenden hat.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Myriad",
+  "name_de": "WachsamkeitMyriade",
+  "reminder_en": "Whenever this creature attacks, for each opponent other than defending player, you may create a token copy that's tapped and attacking that player or a planeswalker they control. Exile the tokens at end of combat.",
+  "reminder_de": "Immer wenn diese Kreatur angreift, kannst du für jeden Gegner außer dem verteidigenden Spieler einen Spielstein ins Spiel bringen, der eine Kopie dieser Kreatur ist. Er kommt getappt und diesen Gegner oder einen Planeswalker, den er kontrolliert, angreifend ins Spiel. Schicke die Spielsteine am Ende des Kampfes ins Exil.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Nightbound",
+  "name_de": "Nightbound",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ninjutsu",
+  "name_de": "Ninjutsu",
+  "reminder_en": "{3}{B}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Nonbasic landwalk",
+  "name_de": "Nonbasic landwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a nonbasic land.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Offering",
+  "name_de": "Fuchsopfer",
+  "reminder_en": "You may cast this spell any time you could cast an instant by sacrificing a Fox and paying the difference in mana costs between this and the sacrificed Fox. Mana cost includes color.",
+  "reminder_de": "Du kannst diese Karte zu jedem Zeitpunkt spielen, zu dem du einen Spontanzauber spielen könntest, indem du einen Fuchs opferst und die Differenz der Manakosten zwischen diesem Zauber und dem geopferten Fuchs bezahlst. (Manakosten schließen die Farben ein.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Offspring",
+  "name_de": "Nachwuchs {2}",
+  "reminder_en": "You may pay an additional {2} as you cast this spell. If you do, when this creature enters, create a 1/1 token copy of it.",
+  "reminder_de": "Du kannst zusätzlich {2} bezahlen, sowie du diesen Zauberspruch wirkst. Falls du dies tust, erzeuge, wenn diese Kreatur ins Spiel kommt, eine 1/1-Spielsteinkopie davon.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Open an Attraction",
+  "name_de": "Open an Attraction",
+  "reminder_en": "Put the top card of your Attraction deck onto the battlefield.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Opus",
+  "name_de": "Opus",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Outlast",
+  "name_de": "Standhaft {W}",
+  "reminder_en": "{W}, {T}: Put a +1/+1 counter on this creature. Outlast only as a sorcery.",
+  "reminder_de": "{W}, {T}: Lege eine +1/+1-Marke auf diese Kreatur. Spiele Standhaft wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Overload",
+  "name_de": "Overload",
+  "reminder_en": "You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\"",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Pack tactics",
+  "name_de": "Pack tactics",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Paradigm",
+  "name_de": "Paradigma",
+  "reminder_en": "Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.",
+  "reminder_de": "Schicke dann diesen Zauberspruch ins Exil. Nachdem du zum ersten Mal einen Zauberspruch mit diesem Namen verrechnet hast, kannst du zu Beginn jeder deiner ersten Hauptphasen eine Kopie davon aus dem Exil wirken, ohne ihre Manakosten zu bezahlen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Paradox",
+  "name_de": "Paradox",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Parley",
+  "name_de": "Parley",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Partner",
+  "name_de": "Partner",
+  "reminder_en": "You can have two commanders if both have partner.",
+  "reminder_de": "Du kannst zwei Kommandeure haben, falls beide Partner haben.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Partner with",
+  "name_de": "Partner with",
+  "reminder_en": "When this creature enters, target player may put Gorm into their hand from their library, then shuffle.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Persist",
+  "name_de": "Beharrlichkeit",
+  "reminder_en": "When this creature dies, if it had no -1/-1 counters on it, return it to the battlefield under its owner's control with a -1/-1 counter on it.",
+  "reminder_de": "Wenn diese Kreatur aus dem Spiel auf einen Friedhof gelegt wird und keine -1/-1-Marke auf ihr lag, bringe sie mit einer -1/-1-Marke unter der Kontrolle ihres Besitzers ins Spiel zurück.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Phasing",
+  "name_de": "Phasing",
+  "reminder_en": "This phases in or out before you untap during each of your untap steps. While it's phased out, it's treated as though it doesn't exist.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Plainscycling",
+  "name_de": "Ebenenumwandlung {2}",
+  "reminder_en": "{2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{2}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Ebenenkarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Plainswalk",
+  "name_de": "Plainswalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a Plains.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Planeswalk",
+  "name_de": "Planeswalk",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Play",
+  "name_de": "Play",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Plot",
+  "name_de": "Aushecken {3}{U}",
+  "reminder_en": "You may pay {3}{U} and exile this card from your hand. Cast it as a sorcery on a later turn without paying its mana cost. Plot only as a sorcery.",
+  "reminder_de": "Du kannst {3}{U} bezahlen und diese Karte aus deiner Hand ins Exil schicken. Wirke sie in einem späteren Zug als Hexerei, ohne ihre Manakosten zu bezahlen. Spiele Aushecken wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Poisonous",
+  "name_de": "Poisonous",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Populate",
+  "name_de": "Bringe einen 1/1 weißen Vogel-Kreaturenspielstein mit Flugfähigkeit ins Spiel und führe dann Bevölkern durch",
+  "reminder_en": "Create a token that's a copy of a creature token you control.",
+  "reminder_de": "Bringe einen Spielstein ins Spiel, der eine Kopie eines Kreaturenspielsteins ist, den du kontrollierst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Power-up",
+  "name_de": "Power-up",
+  "reminder_en": "Activate each power-up ability only once. Reduce the cost by his mana cost if he entered this turn.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Prepared",
+  "name_de": "Prepared",
+  "reminder_en": "Only creatures with prepare spells can become prepared.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Proliferate",
+  "name_de": "Wucherung",
+  "reminder_en": "Choose any number of permanents and/or players, then give each another counter of each kind already there.",
+  "reminder_de": "Du bestimmst eine beliebige Anzahl an bleibenden Karten und/oder Spielern, auf denen Marken liegen, und gibst ihnen dann eine weitere Marke einer Sorte, die dort bereits liegt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Protection",
+  "name_de": "Schutz vor",
+  "reminder_en": "This creature can't be blocked, targeted, dealt damage, or enchanted by anything black.",
+  "reminder_de": "Diese Kreatur kann von nichts Mehrfarbigem geblockt oder als Ziel bestimmt werden, von ihm Schaden zugefügt bekommen oder von ihm verzaubert oder ausgerüstet werden.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Prototype",
+  "name_de": "Prototyp",
+  "reminder_en": "You may cast this spell with different mana cost, color, and size. It keeps its abilities and types.",
+  "reminder_de": "Du kannst diesen Zauberspruch mit anderen Manakosten, Farben und anderer Größe wirken. Er behält seine Fähigkeiten und Typen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Provoke",
+  "name_de": "Provoke",
+  "reminder_en": "Whenever this creature attacks, you may have target creature defending player controls untap and block it if able.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Prowess",
+  "name_de": "Tatkraft",
+  "reminder_en": "Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Prowl",
+  "name_de": "Beutezug {3}{U}",
+  "reminder_en": "You may cast this for its prowl cost if you dealt combat damage to a player this turn with a Rogue.",
+  "reminder_de": "Du kannst diesen Zauber für seine Beutezugkosten spielen, falls du in diesem Zug mit einem Räuber einem Spieler Kampfschaden zugefügt hast.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Radiance",
+  "name_de": "Radiance",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Raid",
+  "name_de": "Überfall",
+  "reminder_en": "the Fridge",
+  "reminder_de": "auf den Kühlschrank",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Rally",
+  "name_de": "Erzeuge dann für jede Zusammenkunftmarke auf ihr einen 1/1 weißen Mönch-Kreaturenspielstein mit Bravour",
+  "reminder_en": "Whenever you cast a noncreature spell, the token gets +1/+1 until end of turn.",
+  "reminder_de": "Immer wenn du einen Nichtkreatur-Zauberspruch wirkst, erhält der Spielstein +1/+1 bis zum Ende des Zuges.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Rampage",
+  "name_de": "Rampage",
+  "reminder_en": "Whenever this creature becomes blocked, it gets +3/+3 until end of turn for each creature blocking it beyond the first.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ravenous",
+  "name_de": "Unersättlich",
+  "reminder_en": "This creature enters with X +1/+1 counters on it. If X is 5 or more, draw a card when it enters.",
+  "reminder_de": "Diese Kreatur kommt mit X +1/+1-Marken ins Spiel. Falls X gleich 5 oder mehr ist, ziehe eine Karte, wenn sie ins Spiel kommt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Reach",
+  "name_de": "Reichweite",
+  "reminder_en": "This creature can block creatures with flying.",
+  "reminder_de": "Diese Kreatur kann fliegende Kreaturen blocken.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Read Ahead",
+  "name_de": "Überblättern",
+  "reminder_en": "Choose a chapter and start with that many lore counters. Add one after your draw step. Skipped chapters don't trigger. Sacrifice after III.",
+  "reminder_de": "Wähle ein Kapitel und beginne mit so vielen Sagenmarken. Füge nach deinem Ziehsegment eine hinzu. Übersprungene Kapitel werden nicht ausgelöst. Opfern nach III.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Rebound",
+  "name_de": "Abprall",
+  "reminder_en": "If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.",
+  "reminder_de": "Falls du diesen Zauberspruch aus deiner Hand wirkst, schicke ihn ins Exil, sowie er verrechnet wird. Du kannst zu Beginn deines nächsten Versorgungssegments diese Karte aus dem Exil wirken, ohne ihre Manakosten zu bezahlen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Reconfigure",
+  "name_de": "Rekonfigurieren {4}",
+  "reminder_en": "{4}: Attach to target creature you control; or unattach from a creature. Reconfigure only as a sorcery. While attached, this isn't a creature.",
+  "reminder_de": "{4}: Lege diese Karte an eine Kreatur deiner Wahl, die du kontrollierst, an oder löse sie von einer Kreatur. Spiele Rekonfigurieren wie eine Hexerei. Solange diese Karte angelegt ist, ist sie keine Kreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Recover",
+  "name_de": "Bergung {1}{W}",
+  "reminder_en": "When a creature is put into your graveyard from the battlefield, you may pay {1}{W}. If you do, return this card from your graveyard to your hand. Otherwise, exile this card.",
+  "reminder_de": "Wenn eine Kreatur aus dem Spiel auf deinen Friedhof gelegt wird, kannst du {1}{W} bezahlen. Falls du dies tust, bringe diese Karte aus deinem Friedhof auf deine Hand zurück. Entferne diese Karte sonst ganz aus dem Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Regenerate",
+  "name_de": "Regenerate",
+  "reminder_en": "The next time this creature would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Reinforce",
+  "name_de": "Unterstützung 2 {2}{W}",
+  "reminder_en": "{2}{W}, Discard this card: Put two +1/+1 counters on target creature.",
+  "reminder_de": "{2}{W}, wirf diese Karte aus deiner Hand ab: Lege zwei +1/+1-Marken auf eine Kreatur deiner Wahl.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Renew",
+  "name_de": "Renew",
+  "reminder_en": "When this creature enters, target player may put Soulblade Renewer into their hand from their library, then shuffle.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Renown",
+  "name_de": "ErstschlagRuhm 1",
+  "reminder_en": "When this creature deals combat damage to a player, if it isn't renowned, put a +1/+1 counter on it and it becomes renowned.",
+  "reminder_de": "Wenn diese Kreatur einem Spieler Kampfschaden zufügt und falls sie nicht ruhmvoll ist, lege eine +1/+1-Marke auf sie und sie wird ruhmvoll.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Repartee",
+  "name_de": "Repartee",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Replicate",
+  "name_de": "Replicate",
+  "reminder_en": "When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Retrace",
+  "name_de": "Bringe zwei 1/1 weiße",
+  "reminder_en": "You may cast this card from your graveyard by discarding a land card in addition to paying its other costs.",
+  "reminder_de": "Kithkin, Soldat",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Reveal",
+  "name_de": "Reveal",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Revolt",
+  "name_de": "Revolt",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Riot",
+  "name_de": "Aufruhr",
+  "reminder_en": "This creature enters with your choice of a +1/+1 counter or haste.",
+  "reminder_de": "Du bestimmst, ob diese Kreatur mit einer +1/+1-Marke oder mit Eile ins Spiel kommt.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ripple",
+  "name_de": "Ripple",
+  "reminder_en": "When you cast this spell, you may reveal the top four cards of your library. You may cast spells with the same name as this spell from among those cards without paying their mana costs. Put the rest on the bottom of your library.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Role token",
+  "name_de": "Role token",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Roll to Visit Your Attractions",
+  "name_de": "Roll to Visit Your Attractions",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Sacrifice",
+  "name_de": "Sacrifice",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Saddle",
+  "name_de": "Aufsatteln 2",
+  "reminder_en": "Tap any number of other creatures you control with total power 2 or more: This Mount becomes saddled until end of turn. Saddle only as a sorcery.",
+  "reminder_de": "Tappe eine beliebige Anzahl anderer Kreaturen, die du kontrollierst und die zusammen Stärke 2 oder mehr haben: Dieses Reittier ist bis zum Ende des Zuges gesattelt. Spiele Aufsatteln wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Scavenge",
+  "name_de": "Scavenge",
+  "reminder_en": "{3}{B}{G}, Exile this card from your graveyard: Put a number of +1/+1 counters equal to this card's power on target creature. Scavenge only as a sorcery.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Scry",
+  "name_de": "Hellsicht",
+  "reminder_en": "Look at the top card of your library. You may put that card on the bottom of your library.",
+  "reminder_de": "Schau dir die oberste Karte deiner Bibliothek an. Du darfst diese Karte unter deine Bibliothek legen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Secret council",
+  "name_de": "Secret council",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Seek",
+  "name_de": "Seek",
+  "reminder_en": "To seek a card, put one at random from your library into your hand.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Set in motion",
+  "name_de": "Set in motion",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Shadow",
+  "name_de": "Shadow",
+  "reminder_en": "This creature can block or be blocked by only creatures with shadow.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Shroud",
+  "name_de": "Shroud",
+  "reminder_en": "This creature can't be the target of spells or abilities.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Shuffle",
+  "name_de": "Shuffle",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Skulk",
+  "name_de": "Schleichen",
+  "reminder_en": "This creature can't be blocked by creatures with greater power.",
+  "reminder_de": "Diese Kreatur kann von Kreaturen mit größerer Stärke nicht geblockt werden.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Slivercycling",
+  "name_de": "Remasuriumwandlung {3}",
+  "reminder_en": "{3}, Discard this card: Search your library for a Sliver card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{3}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Remasurikarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Sneak",
+  "name_de": "Finte {1W}",
+  "reminder_en": "You may cast this spell for {1}{W} if you also return an unblocked attacker you control to hand during the declare blockers step.",
+  "reminder_de": "Du kannst diesen Zauberspruch während des Blocker-deklarieren-Segments für {1W} wirken, falls du zusätzlich einen deiner ungeblockten Angreifer auf die Hand zurückbringst.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Solved",
+  "name_de": "Solved",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Soulbond",
+  "name_de": "Soulbond",
+  "reminder_en": "You may pair this creature with another unpaired creature when either enters. They remain paired for as long as you control both of them.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Soulshift",
+  "name_de": "Seelenwanderung 4",
+  "reminder_en": "When this creature dies, you may return target Spirit card with mana value 4 or less from your graveyard to your hand.",
+  "reminder_de": "Wenn diese Karte aus dem Spiel auf einen Friedhof gelegt wird, kannst du eine Geist-Karte deiner Wahl mit umgewandelten Manakosten von 4 oder weniger aus deinem Friedhof auf deine Hand zurückbringen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Specialize",
+  "name_de": "Specialize",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Spectacle",
+  "name_de": "Spektakel {2}{B}",
+  "reminder_en": "You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.",
+  "reminder_de": "Du kannst diesen Zauberspruch für seine Spektakel-Kosten anstelle seiner Manakosten wirken, falls ein Gegner in diesem Zug Lebenspunkte verloren hat.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Spell mastery",
+  "name_de": "Spell mastery",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Splice",
+  "name_de": "Splice",
+  "reminder_en": "As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Split second",
+  "name_de": "Sekundenbruchteil",
+  "reminder_en": "As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.",
+  "reminder_de": "Solange dieser Zauberspruch sich auf dem Stapel befindet, können Spieler keine Zaubersprüche oder aktivierte Fähigkeiten spielen, die keine Manafähigkeiten sind.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Spree",
+  "name_de": "Exzess",
+  "reminder_en": "Choose one or more additional costs.",
+  "reminder_de": "Bestimme eines oder mehrere als zusätzliche Kosten.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Squad",
+  "name_de": "Trupp {2}",
+  "reminder_en": "As an additional cost to cast this spell, you may pay {2} any number of times. When this creature enters, create that many tokens that are copies of it.",
+  "reminder_de": "Als zusätzliche Kosten, um diesen Zauberspruch zu wirken, kannst du beliebig oft {2} bezahlen. Wenn diese Kreatur ins Spiel kommt, erzeuge entsprechend viele Spielsteine, die Kopien von ihr sind.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Start your engines!",
+  "name_de": "Starte die Motoren",
+  "reminder_en": "If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.",
+  "reminder_de": "Falls du kein Tempo hast, beginnt es bei 1. Es erhöht sich einmal in jedem deiner Züge, wenn ein Gegner Lebenspunkte verliert. Das Maximaltempo ist 4.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Station",
+  "name_de": "Station",
+  "reminder_en": "Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.",
+  "reminder_de": "Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Storm",
+  "name_de": "Sturm",
+  "reminder_en": "When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.",
+  "reminder_de": "Wenn du diesen Zauberspruch spielst, kopiere ihn einmal für jeden Zauberspruch, der in diesem Zug bereits gespielt wurde. Du kannst andere Ziele für diese Kopien bestimmen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Strive",
+  "name_de": "Strive",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Sunburst",
+  "name_de": "Sonneneruption",
+  "reminder_en": "This artifact enters with a charge counter on it for each color of mana spent to cast it.",
+  "reminder_de": "Diese Karte kommt für jede unterschiedliche Manafarbe, die beim Bezahlen ihrer Kosten verwendet wurde, mit einer Ladungsmarke ins Spiel.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Support",
+  "name_de": "wende Beistand 2 an",
+  "reminder_en": "Put a +1/+1 counter on each of up to two other target creatures.",
+  "reminder_de": "Lege je eine +1/+1-Marke auf bis zu zwei andere Kreaturen deiner Wahl.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Surge",
+  "name_de": "Schwall {2}{U}",
+  "reminder_en": "You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.",
+  "reminder_de": "Du kannst diesen Zauberspruch für seine Schwall-Kosten wirken, falls du oder ein Teamkamerad in diesem Zug bereits einen anderen Zauberspruch gewirkt hat.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Surveil",
+  "name_de": "Überwachen",
+  "reminder_en": "Look at the top card of your library. You may put that card into your graveyard.",
+  "reminder_de": "Schaue dir die oberste Karte deiner Bibliothek an. Du kannst sie auf deinen Friedhof legen.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Survival",
+  "name_de": "Survival",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Suspect",
+  "name_de": "die ein Gegner kontrolliert",
+  "reminder_en": "A suspected creature has menace and can't block.",
+  "reminder_de": "Eine verdächtigte Kreatur hat Bedrohlichkeit und kann nicht blocken.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Suspend",
+  "name_de": "Suspend",
+  "reminder_en": "Rather than cast this card from your hand, pay {0} and exile it with three time counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast it without paying its mana cost.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Swampcycling",
+  "name_de": "Swampcycling",
+  "reminder_en": "{2}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Swampwalk",
+  "name_de": "Swampwalk",
+  "reminder_en": "This creature can't be blocked as long as defending player controls a Swamp.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Sweep",
+  "name_de": "Sweep",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Tap",
+  "name_de": "Tap",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Teamwork",
+  "name_de": "Teamwork",
+  "reminder_en": "As an additional cost to cast this spell, you may tap any number of creatures you control with total power 3 or more.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Tempting offer",
+  "name_de": "Tempting offer",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Threshold",
+  "name_de": "Grenzwert Die verzauberte Kreatur kann nicht Ziel von Zaubersprüchen oder Fähigkeiten sein",
+  "reminder_en": "It can't be the target of spells or abilities.",
+  "reminder_de": "Du hast den Grenzwert erreicht, solange sieben oder mehr Karten in deinem Friedhof sind.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Tiered",
+  "name_de": "Stufenmagie",
+  "reminder_en": "Choose one additional cost.",
+  "reminder_de": "Bestimme eine der zusätzlichen Kostenoptionen.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Time Travel",
+  "name_de": "Reise durch die Zeit",
+  "reminder_en": "For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.",
+  "reminder_de": "Für jede ausgesetzte Karte, die du besitzt, und jede bleibende Karte mit Zeitmarke, die du kontrollierst, kannst du eine Zeitmarke hinzufügen oder entfernen.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Toxic",
+  "name_de": "Toxisch 1",
+  "reminder_en": "Players dealt combat damage by this creature also get a poison counter.",
+  "reminder_de": "Spieler, denen von dieser Kreatur Kampfschaden zugefügt wird, erhalten außerdem eine Giftmarke.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Training",
+  "name_de": "Training",
+  "reminder_en": "Whenever this creature attacks with another creature with greater power, put a +1/+1 counter on this creature.",
+  "reminder_de": "Immer wenn diese Kreatur zusammen mit einer stärkeren Kreatur angreift, lege eine +1/+1-Marke auf diese Kreatur.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Trample",
+  "name_de": "Trampelschaden",
+  "reminder_en": "This creature can deal excess combat damage to the player or planeswalker it's attacking.",
+  "reminder_de": "Diese Kreatur kann überschüssigen Kampfschaden dem angegriffenen Spieler oder Planeswalker zufügen.",
+  "aliases": [
+   "trample over"
+  ]
+ },
+ {
+  "type": "ability",
+  "name_en": "Transfigure",
+  "name_de": "Umgestalten {1}{B}{B}",
+  "reminder_en": "{1}{B}{B}, Sacrifice this creature: Search your library for a creature card with the same mana value as this creature, put that card onto the battlefield, then shuffle. Transfigure only as a sorcery.",
+  "reminder_de": "{1}{B}{B}, opfere diese Kreatur: Durchsuche deine Bibliothek nach einer Kreaturenkarte mit den gleichen umgewandelten Manakosten wie diese Kreatur und bringe jene Karte ins Spiel. Mische danach deine Bibliothek. Spiele diese Fähigkeit nur wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Transform",
+  "name_de": "Transform",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Transmute",
+  "name_de": "Transmute",
+  "reminder_en": "{1}{U}{B}, Discard this card: Search your library for a card with the same mana value as this card, reveal it, put it into your hand, then shuffle. Transmute only as a sorcery.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Treasure",
+  "name_de": "Treasure",
+  "reminder_en": "This effect lasts indefinitely.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Tribute",
+  "name_de": "Tribute",
+  "reminder_en": "As this creature enters, an opponent of your choice may put a +1/+1 counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Triple",
+  "name_de": "Triple",
+  "reminder_en": "This creature deals first-strike, regular, and last-strike combat damage.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Typecycling",
+  "name_de": "Typecycling",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Umbra armor",
+  "name_de": "Totembeistand",
+  "reminder_en": "If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.",
+  "reminder_de": "Falls die verzauberte Kreatur zerstört würde, entferne stattdessen allen Schaden von ihr und zerstöre diese Aura.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Undaunted",
+  "name_de": "Unverzagt",
+  "reminder_en": "This spell costs {1} less to cast for each opponent.",
+  "reminder_de": "Dieser Zauberspruch kostet beim Wirken für jeden Gegner {1} weniger.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Underdog",
+  "name_de": "Underdog",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Undergrowth",
+  "name_de": "Undergrowth",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Undying",
+  "name_de": "Undying",
+  "reminder_en": "When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Unearth",
+  "name_de": "Exhumieren {U}",
+  "reminder_en": "{U}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.",
+  "reminder_de": "{U}: Bringe diese Karte aus deinem Friedhof ins Spiel zurück. Sie hat Eile. Entferne sie am Ende des Zuges oder falls sie das Spiel verlassen würde ganz aus dem Spiel. Spiele Exhumieren nur wie eine Hexerei.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Unleash",
+  "name_de": "Unleash",
+  "reminder_en": "You may have this creature enter with a +1/+1 counter on it. It can't block as long as it has a +1/+1 counter on it.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Untap",
+  "name_de": "Untap",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Valiant",
+  "name_de": "Valiant",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Vanishing",
+  "name_de": "Verschwinden 3",
+  "reminder_en": "This creature enters with three time counters on it. At the beginning of your upkeep, remove a time counter from it. When the last is removed, sacrifice it.",
+  "reminder_de": "Diese bleibende Karte kommt mit drei Zeitmarken ins Spiel. Entferne zu Beginn deines Versorgungssegments eine Zeitmarke von ihr. Wenn die letzte Zeitmarke entfernt wird, opfere die bleibende Karte.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Venture into the dungeon",
+  "name_de": "wage dich ins Gewölbe",
+  "reminder_en": "Enter the first room or advance to the next room.",
+  "reminder_de": "Betritt den ersten Raum oder rücke in den nächsten Raum vor.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Vigilance",
+  "name_de": "Wachsamkeit",
+  "reminder_en": "Attacking doesn't cause this creature to tap.",
+  "reminder_de": "Das Angreifen führt nicht dazu, dass diese Kreatur getappt wird.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Vivid",
+  "name_de": "Vivid",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Void",
+  "name_de": "Void",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Vote",
+  "name_de": "Vote",
+  "reminder_en": "The votes can be for different choices or for the same choice.",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Ward",
+  "name_de": "Schutz",
+  "reminder_en": "Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.",
+  "reminder_de": "Immer wenn diese Kreatur das Ziel eines Zauberspruchs oder einer Fähigkeit wird, den bzw. die ein Gegner kontrolliert, neutralisiere ihn bzw. sie, es sei denn, jener Spieler bezahlt {2}.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Warp",
+  "name_de": "Warp {4}",
+  "reminder_en": "You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.",
+  "reminder_de": "You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.",
+  "aliases": []
+ },
+ {
+  "type": "action",
+  "name_en": "Waterbend",
+  "name_de": "Wasserbändigen",
+  "reminder_en": "While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.",
+  "reminder_de": "Während du Wasserbändigen-Kosten bezahlst, kannst du deine Artefakte und Kreaturen tappen, um zu helfen. Jedes bzw. jede bezahlt für {1}.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Web-slinging",
+  "name_de": "Netzschuss {W}",
+  "reminder_en": "You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.",
+  "reminder_de": "Du kannst diesen Zauberspruch für {W} wirken, falls du zusätzlich eine getappte Kreatur, die du kontrollierst, auf die Hand ihres Besitzers zurückbringst.",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Will of the council",
+  "name_de": "Will of the council",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability_word",
+  "name_en": "Will of the Planeswalkers",
+  "name_de": "Will of the Planeswalkers",
+  "reminder_en": "",
+  "reminder_de": "",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Wither",
+  "name_de": "Verdorren",
+  "reminder_en": "This deals damage to creatures in the form of -1/-1 counters.",
+  "reminder_de": "Dies fügt Kreaturen Schaden in Form von -1/-1-Marken zu.",
+  "aliases": []
+ },
+ {
+  "type": "ability",
+  "name_en": "Wizardcycling",
+  "name_de": "Zaubererumwandlung {3}",
+  "reminder_en": "{3}, Discard this card: Search your library for a Wizard card, reveal it, put it into your hand, then shuffle.",
+  "reminder_de": "{3}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Zaubererkarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.",
+  "aliases": []
+ }
+]

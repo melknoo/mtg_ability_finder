@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ability Finder</string>
+    <string name="search_hint">Fähigkeit suchen / search ability…</string>
+    <string name="no_results">Keine Treffer / No results</string>
+    <string name="no_reminder">Kein Erinnerungstext verfügbar / No reminder text available</string>
+    <string name="lang_en">EN</string>
+    <string name="lang_de">DE</string>
+    <string name="type_ability">Fähigkeit / Ability</string>
+    <string name="type_action">Aktion / Action</string>
+    <string name="type_ability_word">Ability Word</string>
+    <string name="data_updated">Daten aktualisiert / Data updated</string>
+</resources>
