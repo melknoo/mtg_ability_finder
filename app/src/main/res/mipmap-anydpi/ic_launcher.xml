@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Legacy launcher icon (API 24-25, no adaptive-icon support):
+         purple background + white "A". Adaptive variant lives in mipmap-anydpi-v26. -->
+    <path
+        android:fillColor="#FF6750A4"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,30 L70,78 L62.5,78 L59,67 L49,67 L45.5,78 L38,78 Z M51,60 L57,60 L54,49 Z" />
+</vector>

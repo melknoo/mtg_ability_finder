@@ -1,4 +1,4 @@
-package de.hansnatur.abilityfinder
+package com.abilityfinder.app
 
 import android.os.Bundle
 import android.text.Editable
@@ -7,7 +7,7 @@ import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.LinearLayoutManager
-import de.hansnatur.abilityfinder.databinding.ActivityMainBinding
+import com.abilityfinder.app.databinding.ActivityMainBinding
 import java.util.Locale
 
 class MainActivity : AppCompatActivity() {

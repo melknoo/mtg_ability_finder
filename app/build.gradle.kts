@@ -1,26 +1,42 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
 
+// Signing credentials are kept out of version control. Create a
+// `keystore.properties` file in the project root (see keystore.properties.example)
+// with storeFile/storePassword/keyAlias/keyPassword to produce signed release
+// builds. Without it, release builds are left unsigned.
+val keystorePropsFile = rootProject.file("keystore.properties")
+val keystoreProps = Properties().apply {
+    if (keystorePropsFile.exists()) {
+        keystorePropsFile.inputStream().use { load(it) }
+    }
+}
+val hasSigning = keystorePropsFile.exists()
+
 android {
-    namespace = "de.hansnatur.abilityfinder"
-    compileSdk = 34
+    namespace = "com.abilityfinder.app"
+    compileSdk = 35
 
     defaultConfig {
-        applicationId = "de.hansnatur.abilityfinder"
+        applicationId = "com.abilityfinder.app"
         minSdk = 24
-        targetSdk = 34
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
     }
 
     signingConfigs {
-        create("release") {
-            storeFile = file("release.keystore")
-            storePassword = "abilityfinder"
-            keyAlias = "abilityfinder"
-            keyPassword = "abilityfinder"
+        if (hasSigning) {
+            create("release") {
+                storeFile = rootProject.file(keystoreProps.getProperty("storeFile"))
+                storePassword = keystoreProps.getProperty("storePassword")
+                keyAlias = keystoreProps.getProperty("keyAlias")
+                keyPassword = keystoreProps.getProperty("keyPassword")
+            }
         }
     }
 
@@ -32,7 +48,9 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("release")
+            if (hasSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
     }
 

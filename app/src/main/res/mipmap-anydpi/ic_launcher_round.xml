@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Legacy round launcher icon (API 24-25): purple disc + white "A". -->
+    <path
+        android:fillColor="#FF6750A4"
+        android:pathData="M54,54 m-54,0 a54,54 0,1 1,108 0 a54,54 0,1 1,-108 0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,30 L70,78 L62.5,78 L59,67 L49,67 L45.5,78 L38,78 Z M51,60 L57,60 L54,49 Z" />
+</vector>

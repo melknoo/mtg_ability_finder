@@ -4,9 +4,10 @@
 /.gradle/
 *.apk
 
-# Signing key — NEVER commit (would let anyone sign fake updates)
+# Signing key & credentials — NEVER commit (would let anyone sign fake updates)
 *.keystore
 *.jks
+keystore.properties
 
 # Generator scratch
 tools/__pycache__/

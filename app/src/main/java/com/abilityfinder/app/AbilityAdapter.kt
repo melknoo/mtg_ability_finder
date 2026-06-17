@@ -1,9 +1,9 @@
-package de.hansnatur.abilityfinder
+package com.abilityfinder.app
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import de.hansnatur.abilityfinder.databinding.ItemAbilityBinding
+import com.abilityfinder.app.databinding.ItemAbilityBinding
 
 class AbilityAdapter(
     private var items: List<Ability>,

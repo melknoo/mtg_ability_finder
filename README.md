@@ -6,7 +6,7 @@ Suche funktioniert in beiden Sprachen; die Daten liegen offline in der App.
 
 ## Projektüberblick
 
-- `app/src/main/java/de/hansnatur/abilityfinder/` — App-Code (eine Activity,
+- `app/src/main/java/com/abilityfinder/app/` — App-Code (eine Activity,
   RecyclerView-Suche, EN/DE-Umschalter).
 - `app/src/main/assets/abilities.json` — die Datenbasis (Keyword-Fähigkeiten,
   Keyword-Aktionen, Ability Words; jeweils EN/DE-Name + Erinnerungstext).

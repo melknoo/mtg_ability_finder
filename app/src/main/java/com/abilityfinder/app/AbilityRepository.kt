@@ -1,4 +1,4 @@
-package de.hansnatur.abilityfinder
+package com.abilityfinder.app
 
 import android.content.Context
 import org.json.JSONArray
