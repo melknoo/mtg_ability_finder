@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ability Finder – Vorschau</title>
+  <style>
+    :root { --accent: #6750A4; }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+           max-width: 720px; margin: 1.5rem auto; padding: 0 1rem; line-height: 1.5;
+           color: #1a1a1a; }
+    h1 { color: var(--accent); margin: 0 0 0.25rem; font-size: 1.5rem; }
+    .subtitle { color: #666; font-size: 0.85rem; margin: 0 0 1rem; }
+    .controls { position: sticky; top: 0; background: #fff; padding-top: 0.5rem;
+                padding-bottom: 0.5rem; border-bottom: 1px solid #eee; z-index: 1; }
+    #search { width: 100%; padding: 0.6rem 0.75rem; font-size: 1rem;
+              border: 1px solid #ccc; border-radius: 8px; }
+    #search:focus { outline: none; border-color: var(--accent); }
+    .langbar { display: flex; gap: 0; margin-top: 0.6rem; }
+    .langbar button { flex: 0 0 auto; padding: 0.35rem 1.1rem; font-size: 0.9rem;
+                      border: 1px solid var(--accent); background: #fff; color: var(--accent);
+                      cursor: pointer; }
+    .langbar button:first-child { border-radius: 8px 0 0 8px; }
+    .langbar button:last-child { border-radius: 0 8px 8px 0; border-left: none; }
+    .langbar button.active { background: var(--accent); color: #fff; }
+    .count { margin-left: auto; align-self: center; color: #666; font-size: 0.8rem; }
+    ul { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+    li { padding: 0.7rem 0; border-bottom: 1px solid #eee; }
+    .name { font-weight: 600; }
+    .type { color: var(--accent); font-size: 0.78rem; text-transform: uppercase;
+            letter-spacing: 0.03em; margin: 0.15rem 0; }
+    .reminder { color: #333; }
+    .reminder.empty { color: #999; font-style: italic; }
+    #empty { color: #666; padding: 1.5rem 0; }
+    #loaderror { color: #b00020; padding: 1rem 0; }
+    #loaderror input { display: block; margin-top: 0.5rem; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <h1>Ability Finder – Vorschau</h1>
+  <p class="subtitle">Lokale Kontrolle von <code>app/src/main/assets/abilities.json</code> (Dev-Tool)</p>
+
+  <div class="controls">
+    <input id="search" type="text" placeholder="Fähigkeit suchen / search ability…" autocomplete="off" autofocus>
+    <div class="langbar">
+      <button id="btnEn" type="button">EN</button>
+      <button id="btnDe" type="button">DE</button>
+      <span class="count" id="count"></span>
+    </div>
+  </div>
+
+  <div id="loaderror" hidden>
+    <strong>abilities.json konnte nicht geladen werden.</strong>
+    Starte den Server mit <code>./tools/preview.sh</code> – oder wähle die Datei manuell:
+    <input id="filepicker" type="file" accept=".json,application/json">
+  </div>
+
+  <p id="empty" hidden>Keine Treffer / No results</p>
+  <ul id="list"></ul>
+
+  <script>
+    // Standardsprache DE wie in der App (german = Locale != "en"; Toggle startet auf DE).
+    let german = true;
+    let all = [];
+
+    const TYPE_LABEL = {
+      action: "Aktion / Action",
+      ability_word: "Ability Word",
+      ability: "Fähigkeit / Ability"
+    };
+    const NO_REMINDER = "Kein Erinnerungstext verfügbar / No reminder text available";
+
+    const $search = document.getElementById("search");
+    const $list = document.getElementById("list");
+    const $empty = document.getElementById("empty");
+    const $count = document.getElementById("count");
+    const $btnEn = document.getElementById("btnEn");
+    const $btnDe = document.getElementById("btnDe");
+
+    // Lower-cased haystack über EN-Name + DE-Name + Aliase (wie Ability.searchKey).
+    function searchKey(a) {
+      let key = (a.name_en || "").toLowerCase() + " " + (a.name_de || "").toLowerCase();
+      for (const alias of (a.aliases || [])) key += " " + String(alias).toLowerCase();
+      return key;
+    }
+
+    // Substring-Match auf getrimmter, lowercased Query; leere Query → alle (AbilityRepository.search).
+    function search(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) return all;
+      return all.filter(a => a._key.includes(q));
+    }
+
+    // "name_en  /  name_de", falls DE vorhanden und (case-insensitiv) abweichend (AbilityAdapter).
+    function displayName(a) {
+      const en = a.name_en || "";
+      const de = a.name_de || "";
+      if (de && de.toLowerCase() !== en.toLowerCase()) return en + "  /  " + de;
+      return en;
+    }
+
+    // Reminder-Auswahl mit Fallback auf die andere Sprache (AbilityAdapter).
+    function reminderText(a) {
+      const de = a.reminder_de || "";
+      const en = a.reminder_en || "";
+      const r = german ? (de || en) : (en || de);
+      return r || "";
+    }
+
+    function render(items) {
+      $list.replaceChildren();
+      for (const a of items) {
+        const li = document.createElement("li");
+
+        const name = document.createElement("div");
+        name.className = "name";
+        name.textContent = displayName(a);
+        li.appendChild(name);
+
+        const type = document.createElement("div");
+        type.className = "type";
+        type.textContent = TYPE_LABEL[a.type] || TYPE_LABEL.ability;
+        li.appendChild(type);
+
+        const reminder = document.createElement("div");
+        const text = reminderText(a);
+        reminder.className = text ? "reminder" : "reminder empty";
+        reminder.textContent = text || NO_REMINDER;
+        li.appendChild(reminder);
+
+        $list.appendChild(li);
+      }
+      $empty.hidden = items.length !== 0;
+      $count.textContent = items.length + " / " + all.length;
+    }
+
+    function applyFilter() {
+      render(search($search.value));
+    }
+
+    function setLanguage(de) {
+      german = de;
+      $btnDe.classList.toggle("active", de);
+      $btnEn.classList.toggle("active", !de);
+      applyFilter();
+    }
+
+    function init(data) {
+      // Sortierung nach EN-Namen (lowercase), wie AbilityRepository.parse.
+      all = data.slice().sort((x, y) =>
+        (x.name_en || "").toLowerCase().localeCompare((y.name_en || "").toLowerCase()));
+      for (const a of all) a._key = searchKey(a);
+      document.getElementById("loaderror").hidden = true;
+      applyFilter();
+    }
+
+    $search.addEventListener("input", applyFilter);
+    $btnEn.addEventListener("click", () => setLanguage(false));
+    $btnDe.addEventListener("click", () => setLanguage(true));
+    setLanguage(true);
+
+    // Manuelle Dateiauswahl als Fallback (z. B. beim Öffnen via file:// ohne Server).
+    document.getElementById("filepicker").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try { init(JSON.parse(reader.result)); }
+        catch (err) { alert("Ungültiges JSON: " + err.message); }
+      };
+      reader.readAsText(file);
+    });
+
+    // Beim Start die lokale Arbeitskopie laden (relativ → bei Server-Root = Projekt-Root korrekt).
+    fetch("../app/src/main/assets/abilities.json")
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(init)
+      .catch(() => { document.getElementById("loaderror").hidden = false; });
+  </script>
+</body>
+</html>

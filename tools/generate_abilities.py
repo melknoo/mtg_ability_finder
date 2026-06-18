@@ -14,12 +14,13 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
 API = "https://api.scryfall.com"
 HEADERS = {"User-Agent": "AbilityFinder/1.0", "Accept": "application/json"}
-PAUSE = 0.08  # respect Scryfall rate limit (~10 req/s)
+PAUSE = 0.1  # respect Scryfall rate limit (max 10 req/s)
 
 OUT = os.path.join(
     os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
@@ -97,10 +98,21 @@ SEED = [
 OVERRIDES = {e["name_en"]: e for e in SEED}
 
 
-def fetch(url):
+def fetch(url, tries=4):
+    """GET + parse JSON, retrying on HTTP 429 so a transient rate-limit doesn't
+    silently zero out results (search_cards swallows errors to [])."""
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < tries - 1:
+                wait = int((e.headers.get("Retry-After") or "5")) + 1
+                print(f"  rate-limited; waiting {wait}s", file=sys.stderr)
+                time.sleep(wait)
+                continue
+            raise
 
 
 def catalog(name):
@@ -120,16 +132,46 @@ def search_cards(query, multilingual=False, dir="asc"):
         return []
 
 
+def card_texts(card, printed=True):
+    """Yield every candidate text body of a card in a stable order.
+
+    Top-level first, then each entry in card_faces (split/transform/DFC/modal
+    cards leave the top-level text empty and put the real text on the faces).
+    `printed=True` prefers printed_text (language-localized, includes reminder
+    text) and falls back to oracle_text per body.
+    """
+    def pick(d):
+        if printed:
+            return d.get("printed_text") or d.get("oracle_text", "")
+        return d.get("oracle_text") or d.get("printed_text", "")
+
+    yield pick(card)
+    for face in card.get("card_faces") or []:
+        yield pick(face)
+
+
+def _norm(s):
+    """Normalize text for token matching: drop {mana} braces and turn all
+    punctuation (dashes, periods, apostrophes, …) into spaces so keyword + cost
+    forms tokenize cleanly. "Escape—{4}{B}{B}" -> "escape", "dungeon." ->
+    "dungeon". Applied to both keyword and card text, so they stay consistent.
+    Word chars (incl. German umlauts) and digits are kept."""
+    s = re.sub(r"\{[^}]*\}", " ", s)   # strip mana-cost symbols
+    s = re.sub(r"[^\w\s]", " ", s)     # punctuation/dashes -> space
+    return s.lower()
+
+
 def parentheticals(text):
-    """Return list of (preceding_chunk, reminder) for each parenthetical."""
+    """Return list of (chunk, reminder) for each parenthetical.
+
+    `chunk` is the raw text preceding the parenthesis (back to the previous one).
+    Matching scopes to the chunk's last line, since MTG prints each ability on
+    its own line and a reminder belongs to the ability on that same line.
+    """
     out = []
     last = 0
     for m in PAREN.finditer(text or ""):
-        chunk = text[last:m.start()]
-        # last non-empty piece before the parenthesis (handles "Scry 1. (…)")
-        pieces = [p.strip() for p in re.split(r"[\n,;.:]", chunk) if p.strip()]
-        piece = pieces[-1] if pieces else ""
-        out.append((piece, m.group(1).strip()))
+        out.append((text[last:m.start()], m.group(1).strip()))
         last = m.end()
     return out
 
@@ -137,26 +179,118 @@ def parentheticals(text):
 def reminder_for(card_text, name):
     """Reminder for `name` in card_text; returns (reminder, ordinal_index).
 
-    Strict: the text right before the parenthesis must be the keyword itself
-    (optionally followed by a cost/number, e.g. "Ward {2}", "Scry 2").
+    Scopes to the line immediately preceding the parenthesis (each MTG ability
+    is on its own line). Matches when the keyword leads that line (cost forms
+    like "Escape—{4}{B}{B}, ..." / "Boast — ..."), or — for single-word keywords
+    — appears in / ends that line (preserves "Scry 1.", verb forms like "it
+    explores"). Line-scoping prevents matching a paren that belongs to a
+    different ability further down the card.
     """
     parens = parentheticals(card_text)
-    nl = name.lower()
+    nl_tokens = _norm(name).split()
+    n = len(nl_tokens)
+    if n == 0:
+        return "", -1
     for i, (chunk, rem) in enumerate(parens):
-        cl = chunk.lower()
-        tokens = cl.split()
-        if not tokens:
+        line = chunk.rsplit("\n", 1)[-1]  # same line as the parenthesis
+        toks = _norm(line).split()
+        if not toks:
             continue
-        # exact, keyword + cost/number, or keyword as first/last word
-        # (incl. verb forms like "it explores" / "Scry 1.")
-        if cl == nl or cl.startswith(nl + " ") or nl in tokens or \
-                (len(nl) >= 4 and (tokens[0].startswith(nl) or tokens[-1].startswith(nl))):
+        # (A) keyword leads the line -> keyword-ability form
+        if toks[:n] == nl_tokens:
+            return rem, i
+        # (B) keyword phrase appears as a contiguous run of tokens in the line
+        #     (e.g. "...you may collect evidence 6. (reminder)"). Multi-word
+        #     phrases are specific; single words need length to avoid matching
+        #     short common words.
+        if (n >= 2 or len(nl_tokens[0]) >= 4) and \
+                any(toks[j:j + n] == nl_tokens for j in range(len(toks) - n + 1)):
+            return rem, i
+        # (C) single-word verb form: last word starts with the keyword
+        if n == 1 and len(nl_tokens[0]) >= 4 and toks[-1].startswith(nl_tokens[0]):
             return rem, i
     return "", -1
 
 
-def german_text(card):
-    """Fetch the German printed_text for the exact same printing, if any."""
+def reminder_for_card(card, name, printed=True):
+    """Scan all bodies (top-level + faces) in stable order.
+
+    Returns (reminder, body_index, paren_index) so EN and DE printings can be
+    aligned by the same composite ordinal.
+    """
+    for bi, text in enumerate(card_texts(card, printed)):
+        r, pi = reminder_for(text, name)
+        if r:
+            return r, bi, pi
+    return "", -1, -1
+
+
+# An ability-word line: "<label> — <rules text>" (em/en dash with optional spaces).
+DASH_LINE = re.compile(r"^\s*.+?\s*[—–]\s*(.+)$")
+
+
+def ability_word_en(card, name):
+    """Extract an ability word's rules text from a card: "Landfall — <text>".
+
+    Ability words have no parenthetical reminder; the explanation is the text
+    after the italic label. Requires the label at the start of a line followed
+    by a dash so substrings don't match (e.g. "Coven" must not hit "Covenant").
+    Returns (text, body_index, dash_ordinal) where dash_ordinal is the index of
+    this line among dash-lines in that body (used to align the German printing).
+    """
+    pat = re.compile(rf"^\s*{re.escape(name)}\s*[—–]\s*(.+)$", re.I)
+    for bi, text in enumerate(card_texts(card)):
+        do = -1
+        for line in (text or "").split("\n"):
+            if DASH_LINE.match(line):
+                do += 1
+                m = pat.match(line)
+                if m:
+                    return m.group(1).strip(), bi, do
+    return "", -1, -1
+
+
+def ability_word_de(de_bodies, body_index, dash_ordinal):
+    """German rules text for an ability word, aligned to the EN extraction.
+
+    The German label is unknown, so pick the dash-line at the same ordinal in
+    the same body (falling back to the first dash-line). Returns "" if none.
+    """
+    if not de_bodies or not (0 <= body_index < len(de_bodies)):
+        return ""
+    found = []
+    for line in (de_bodies[body_index] or "").split("\n"):
+        m = DASH_LINE.match(line)
+        if m:
+            found.append(m.group(1).strip())
+    if not found:
+        return ""
+    if 0 <= dash_ordinal < len(found):
+        return found[dash_ordinal]
+    return found[0]
+
+
+def ability_word_de_search(name, query_template):
+    """Fallback German rules text for an ability word from any recent German
+    printing. Used when the EN-picked card has no labeled German printing
+    (e.g. it's an old or promo-only card). Takes the first dash-line found.
+    """
+    for card in search_cards(query_template.format(name=name) + " lang:de",
+                             multilingual=True, dir="desc")[:60]:
+        for line in (card.get("printed_text", "") or "").split("\n"):
+            m = DASH_LINE.match(line)
+            if m:
+                return m.group(1).strip()
+    return ""
+
+
+def german_bodies(card):
+    """German text bodies for the same printing, in card_texts() order.
+
+    Returns [top-level, face0, face1, ...] so a composite (body_index,
+    paren_index) maps 1:1 between the EN card and its /de printing. None on
+    failure (missing set/collector number or fetch error).
+    """
     set_code = card.get("set")
     cn = card.get("collector_number")
     if not set_code or not cn:
@@ -164,7 +298,7 @@ def german_text(card):
     try:
         time.sleep(PAUSE)
         de = fetch(f"{API}/cards/{set_code}/{urllib.parse.quote(str(cn))}/de")
-        return de.get("printed_text", "")
+        return list(card_texts(de, printed=True))
     except Exception:
         return None
 
@@ -173,37 +307,56 @@ def build(kind, names, query_template):
     results = []
     for name in names:
         time.sleep(PAUSE)
-        # Scan printings until one printed the reminder text (printed_text).
-        rem_en, ordinal, picked = "", -1, None
-        for card in search_cards(query_template.format(name=name))[:90]:
-            text = card.get("printed_text") or card.get("oracle_text", "")
-            r, o = reminder_for(text, name)
-            if r:
-                rem_en, ordinal, picked = r, o, card
-                break
+        rem_en, body_i, paren_i, picked = "", -1, -1, None
+        aw_ordinal = -1  # dash-line ordinal (ability words only)
+
+        if kind == "ability_word":
+            # No parenthetical reminder exists; extract "Label — <rules text>".
+            # Labels only appear on modern templating, so scan recent-first and
+            # use ONE card for both languages (so EN/DE describe the same example).
+            for card in search_cards(query_template.format(name=name), dir="desc")[:60]:
+                t, bi, do = ability_word_en(card, name)
+                if t:
+                    rem_en, body_i, aw_ordinal, picked = t, bi, do, card
+                    break
+        else:
+            # Scan printings (incl. card faces) until one shows the reminder.
+            for card in search_cards(query_template.format(name=name))[:90]:
+                r, bi, pi = reminder_for_card(card, name, printed=True)
+                if r:
+                    rem_en, body_i, paren_i, picked = r, bi, pi, card
+                    break
 
         rem_de = ""
         name_de = DE_NAMES.get(name, ("", []))[0]
-        if picked is not None and ordinal >= 0:
-            # 1) German text of the exact same printing, aligned by ordinal.
-            de_text = german_text(picked)
-            de_parens = parentheticals(de_text) if de_text else []
-            if ordinal < len(de_parens):
-                chunk, rem_de = de_parens[ordinal]
-                if not name_de and chunk:
-                    name_de = chunk
-            # 2) Fallback: if we know the German keyword name, search German
-            #    printings and match it by name (more reliable than ordinal).
-            if not rem_de and name_de and name_de != name:
-                for d in ("desc", "asc"):
-                    for card in search_cards(query_template.format(name=name) + " lang:de",
-                                             multilingual=True, dir=d)[:90]:
-                        r, _ = reminder_for(card.get("printed_text", ""), name_de)
-                        if r:
-                            rem_de = r
+        if picked is not None and body_i >= 0:
+            de_bodies = german_bodies(picked)
+            if kind == "ability_word":
+                rem_de = ability_word_de(de_bodies, body_i, aw_ordinal)
+                if not rem_de:
+                    rem_de = ability_word_de_search(name, query_template)
+            else:
+                # 1) German text of the same printing, aligned by (body, paren).
+                if de_bodies and body_i < len(de_bodies):
+                    de_parens = parentheticals(de_bodies[body_i])
+                    if 0 <= paren_i < len(de_parens):
+                        chunk, rem_de = de_parens[paren_i]
+                        if not name_de and chunk:
+                            pieces = [p.strip() for p in re.split(r"[\n,;.:]", chunk) if p.strip()]
+                            if pieces:
+                                name_de = pieces[-1]
+                # 2) Fallback: if we know the German keyword name, search German
+                #    printings and match it by name (more reliable than ordinal).
+                if not rem_de and name_de and name_de != name:
+                    for d in ("desc", "asc"):
+                        for card in search_cards(query_template.format(name=name) + " lang:de",
+                                                 multilingual=True, dir=d)[:90]:
+                            r, _bi, _pi = reminder_for_card(card, name_de, printed=True)
+                            if r:
+                                rem_de = r
+                                break
+                        if rem_de:
                             break
-                    if rem_de:
-                        break
 
         if not name_de:
             name_de = name
