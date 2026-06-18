@@ -27,8 +27,8 @@
   "type": "ability_word",
   "name_en": "Adamant",
   "name_de": "Adamant",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "If at least three green mana was spent to cast this spell, the creature you control gains indestructible until end of turn.",
+  "reminder_de": "Falls drei oder mehr farblose Mana ausgegeben wurden, um diesen Zauberspruch zu wirken, bringe eine bleibende Karte mit ungeradem Manabetrag aus deinem Friedhof ins Spiel zurück.",
   "aliases": []
  },
  {
@@ -43,8 +43,8 @@
   "type": "ability_word",
   "name_en": "Addendum",
   "name_de": "Addendum",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "If you cast this spell during your main phase, put a +1/+1 counter on each of those creatures and they gain vigilance until end of turn.",
+  "reminder_de": "Falls du diesen Zauberspruch während deiner Hauptphase gewirkt hast, lege auf jede der Kreaturen eine +1/+1-Marke und sie erhalten Wachsamkeit bis zum Ende des Zuges.",
   "aliases": []
  },
  {
@@ -74,9 +74,9 @@
  {
   "type": "ability",
   "name_en": "Aftermath",
-  "name_de": "Aftermath",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Nachhall",
+  "reminder_en": "Cast this spell only from your graveyard. Then exile it.",
+  "reminder_de": "Wirke diesen Zauberspruch nur aus deinem Friedhof. Schicke ihn danach ins Exil.",
   "aliases": []
  },
  {
@@ -91,8 +91,8 @@
   "type": "ability_word",
   "name_en": "Alliance",
   "name_de": "Alliance",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever another creature you control enters, Slash deals 2 damage to each opponent.",
+  "reminder_de": "Immer wenn eine andere Kreatur unter deiner Kontrolle ins Spiel kommt, erzeuge einen Schatz-Spielstein, falls es das erste oder zweite Mal ist, das diese Fähigkeit in diesem Zug verrechnet wird. Anderenfalls kannst du {X} bezahlen. Wenn du dies tust, fügt der Rosensalon-Schatzmeister einem Ziel deiner Wahl X Schadenspunkte zu.",
   "aliases": []
  },
  {
@@ -211,8 +211,8 @@
   "type": "ability_word",
   "name_en": "Battalion",
   "name_de": "Battalion",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever General Thunderbolt Ross and at least two other creatures attack, attacking creatures get +1/+0 until end of turn.",
+  "reminder_de": "Immer wenn Wächterin Sarah Lyons und mindestens zwei andere Kreaturen angreifen, fügt Wächterin Sarah Lyons einem Spieler deiner Wahl so viele Schadenspunkte zu, wie du Artefakte kontrollierst.",
   "aliases": []
  },
  {
@@ -242,9 +242,9 @@
  {
   "type": "action",
   "name_en": "Blight",
-  "name_de": "Zu Beginn deines Endsegments ziehst du eine Karte und wendest Fäulnis 1 an",
-  "reminder_en": "Put a -1/-1 counter on a creature you control.",
-  "reminder_de": "Lege eine -1/-1-Marke auf eine Kreatur, die du kontrollierst.",
+  "name_de": "Abwehr - Fäulnis 2",
+  "reminder_en": "To blight 2, a player puts two -1/-1 counters on a creature they control.",
+  "reminder_de": "Für Fäulnis 2 legt ein Spieler zwei -1/-1-Marken auf eine Kreatur, die er kontrolliert.",
   "aliases": []
  },
  {
@@ -259,8 +259,8 @@
   "type": "ability_word",
   "name_en": "Bloodrush",
   "name_de": "Bloodrush",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "{R}{G}, Discard this card: Target attacking creature gets +4/+4 and gains trample until end of turn.",
+  "reminder_de": "{G}, wirf die Viper der Einöden ab: Eine angreifende Kreatur deiner Wahl erhält +1/+2 und Todesberührung bis zum Ende des Zuges.",
   "aliases": []
  },
  {
@@ -274,9 +274,9 @@
  {
   "type": "ability",
   "name_en": "Boast",
-  "name_de": "Boast",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Lege eine +1/+1-Marke auf ihn",
+  "reminder_en": "Activate only if this creature attacked this turn and only once each turn.",
+  "reminder_de": "Aktiviere diese Fähigkeit nur, falls diese Kreatur in diesem Zug als Angreifer deklariert wurde, und nur einmal pro Zug.",
   "aliases": []
  },
  {
@@ -290,9 +290,9 @@
  {
   "type": "ability",
   "name_en": "Bushido",
-  "name_de": "Bushido 1",
-  "reminder_en": "Whenever this creature blocks or becomes blocked, it gets +1/+1 until end of turn.",
-  "reminder_de": "Wenn diese Karte blockt oder geblockt wird, erhält sie +1/+1 bis zum Ende des Zuges.",
+  "name_de": "Bushido",
+  "reminder_en": "Whenever this creature blocks or becomes blocked, it gets +2/+2 until end of turn.",
+  "reminder_de": "",
   "aliases": []
  },
  {
@@ -331,8 +331,8 @@
   "type": "ability_word",
   "name_en": "Celebration",
   "name_de": "Celebration",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "As long as two or more nonland permanents entered the battlefield under your control this turn, Goddric is a Dragon with base power and toughness 4/4, flying, and \"{R}: Dragons you control get +1/+0 until end of turn.\" (It loses all other creature types.)",
+  "reminder_de": "Zu Beginn deines Endsegments und falls zwei oder mehr bleibende Karten, die keine Länder sind, in diesem Zug unter deiner Kontrolle ins Spiel gekommen sind, ziehe eine Karte.",
   "aliases": []
  },
  {
@@ -355,8 +355,8 @@
   "type": "ability_word",
   "name_en": "Channel",
   "name_de": "Channel",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "{6}, Discard this card: Put a +1/+1 counter on each creature you control. Draw a card.",
+  "reminder_de": "{X}{X}{G}{G}, wirf diese Karte ab: Bringe X nichtlegendäre Karten deiner Wahl aus deinem Friedhof auf deine Hand zurück.",
   "aliases": []
  },
  {
@@ -371,7 +371,7 @@
   "type": "ability_word",
   "name_en": "Chroma",
   "name_de": "Chroma",
-  "reminder_en": "",
+  "reminder_en": "When this creature enters, create a 0/1 white Goat creature token for each white mana symbol in the mana costs of permanents you control.",
   "reminder_de": "",
   "aliases": []
  },
@@ -386,9 +386,9 @@
  {
   "type": "action",
   "name_en": "Clash",
-  "name_de": "befehde dich mit dem verteidigenden Spieler",
-  "reminder_en": "Each clashing player reveals the top card of their library, then puts that card on their choice of the top or bottom. A player wins if their card had a greater mana value.",
-  "reminder_de": "Jeder Spieler in einer Fehde deckt die oberste Karte seiner Bibliothek auf und legt sie dann auf oder unter seine Bibliothek. Ein Spieler gewinnt die Fehde, falls seine Karte den höheren Manabetrag hat.",
+  "name_de": "enttappt diese Kreatur nicht während des nächsten Enttappsegments ihres Beherrschers",
+  "reminder_en": "This ability triggers after the clash ends.",
+  "reminder_de": "Diese Fähigkeit wird ausgelöst, nachdem die Fehde endet.",
   "aliases": []
  },
  {
@@ -402,7 +402,7 @@
  {
   "type": "action",
   "name_en": "Cloak",
-  "name_de": "mische den Haufen und tarne sie dann",
+  "name_de": "tarne die oberste Karte deiner Bibliothek und lege dann den Kryptischen Mantel an sie an",
   "reminder_en": "To cloak a card, put it onto the battlefield face down as a 2/2 creature with ward {2}. Turn it face up any time for its mana cost if it's a creature card.",
   "reminder_de": "Um eine Karte zu tarnen, bringe sie als eine 2/2 Kreatur mit Abwehr {2} verdeckt ins Spiel. Decke sie zu einem beliebigen Zeitpunkt für ihre Manakosten auf, falls es eine Kreaturenkarte ist.",
   "aliases": []
@@ -411,16 +411,16 @@
   "type": "ability_word",
   "name_en": "Cohort",
   "name_de": "Cohort",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "{T}, Tap an untapped Ally you control: This creature deals 1 damage to target opponent or planeswalker.",
+  "reminder_de": "{T}, tappe einen ungetappten Verbündeten, den du kontrollierst: Zadas Kommando fügt einem Gegner deiner Wahl 1 Schadenspunkt zu.",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Collect evidence",
-  "name_de": "Beweissicherung 6",
-  "reminder_en": "To pay this bestow cost, pay {R} and exile cards with total mana value 6 or greater from your graveyard.",
-  "reminder_de": "Um diese Göttergabe-Kosten zu bezahlen, bezahle {R} und schicke Karten mit Gesamt-Manabetrag 6 oder mehr aus deinem Friedhof ins Exil.",
+  "name_de": "kannst du Beweissicherung 6 durchführen",
+  "reminder_en": "Exile cards with total mana value 6 or greater from your graveyard.",
+  "reminder_de": "Schicke Karten mit Gesamt-Manabetrag 6 oder mehr aus deinem Friedhof ins Exil.",
   "aliases": []
  },
  {
@@ -475,23 +475,23 @@
   "type": "ability_word",
   "name_en": "Constellation",
   "name_de": "Constellation",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever this creature or another enchantment you control enters, creatures your opponents control get -1/-1 until end of turn.",
+  "reminder_de": "Immer wenn eine Verzauberung unter deiner Kontrolle ins Spiel kommt, erhält die Begünstigte des Iroas Doppelschlag bis zum Ende des Zuges. (Sie fügt sowohl Erstschlags- als auch normalen Kampfschaden zu.)",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Converge",
   "name_de": "Converge",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Exile target nonland permanent if its mana value is less than or equal to the number of colors of mana spent to cast this spell.",
+  "reminder_de": "Du ziehst X Karten und verlierst X Lebenspunkte, wobei X gleich der Anzahl an unterschiedlichen Farben von Mana ist, das ausgegeben wurde, um diesen Zauberspruch zu wirken.",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Convert",
   "name_de": "Convert",
-  "reminder_en": "",
+  "reminder_en": "If it has no +1/+1 counters on it, put three +1/+1 counters on it.",
   "reminder_de": "",
   "aliases": []
  },
@@ -507,16 +507,16 @@
   "type": "ability_word",
   "name_en": "Corrupted",
   "name_de": "Corrupted",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "When Norn's Fetchling enters, conjure a card named Plains into your hand. If an opponent has three or more poison counters, you may seek a nonland card instead.",
+  "reminder_de": "Zu Beginn deines Versorgungssegments und falls ein Gegner drei oder mehr Giftmarken hat, bestimme eine Kreatur, die du kontrollierst, und ziehe dann eine Anzahl Karten in Höhe ihres Toxisch-Gesamtwerts.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Council's dilemma",
   "name_de": "Council's dilemma",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Starting with you, each player votes for past or present. You mill a card for each past vote, then Fateful Tempest deals damage to each opponent equal to the total mana value of cards milled this way. Exile the top card of your library for each present vote. Until the end of your next turn, you may play the exiled cards.",
+  "reminder_de": "Beginnend mit dir stimmt jeder Spieler für Wildheit oder Freiheit. Für jede Wildheit-Stimme deckst du Karten oben von deiner Bibliothek auf, bis du eine Kreaturenkarte aufdeckst. Bringe jene Kreaturenkarten ins Spiel und mische dann den Rest in deine Bibliothek. Für jede Freiheit-Stimme kannst du eine Permanent-Karte aus deiner Hand ins Spiel bringen.",
   "aliases": []
  },
  {
@@ -531,15 +531,15 @@
   "type": "ability_word",
   "name_en": "Coven",
   "name_de": "Coven",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "As long as you control three or more creatures with different powers, you may cast creature spells from the top of your library.",
+  "reminder_de": "Solange du drei oder mehr Kreaturen mit unterschiedlicher Stärke kontrollierst, kannst du Kreaturenzauber oben von deiner Bibliothek wirken.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Covercast",
   "name_de": "Covercast",
-  "reminder_en": "",
+  "reminder_en": "Whenever you cast another instant or sorcery spell, if five or more mana was spent to cast it, this card intensifies.",
   "reminder_de": "",
   "aliases": []
  },
@@ -547,7 +547,7 @@
   "type": "ability",
   "name_en": "Craft",
   "name_de": "Craft",
-  "reminder_en": "",
+  "reminder_en": "{3}{R}{R}, Exile this artifact, Exile the four or more from your graveyard: Return this card transformed under its owner's control. Craft only as a sorcery.",
   "reminder_de": "",
   "aliases": []
  },
@@ -594,9 +594,9 @@
  {
   "type": "ability",
   "name_en": "Daybound",
-  "name_de": "Daybound",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Tagaktiv",
+  "reminder_en": "If a player casts no spells during their own turn, it becomes night next turn.",
+  "reminder_de": "Falls ein Spieler in seinem eigenen Zug keine Zaubersprüche wirkt, wird es im nächsten Zug Nacht.",
   "aliases": []
  },
  {
@@ -626,9 +626,9 @@
  {
   "type": "ability_word",
   "name_en": "Delirium",
-  "name_de": "solange dein Friedhof vier oder mehr unterschiedlichen Kartentypen enthält",
-  "reminder_en": "A creature with menace can't be blocked except by two or more creatures.",
-  "reminder_de": "Eine Kreatur mit Bedrohlichkeit kann nicht geblockt werden, außer von zwei oder mehr Kreaturen.",
+  "name_de": "Delirium",
+  "reminder_en": "As long as there are four or more card types among cards in your graveyard, this creature gets +2/+2, has flying, and attacks each combat if able.",
+  "reminder_de": "Solange dein Friedhof vier oder mehr unterschiedliche Kartentypen enthält, ist die maximale Handkartenzahl jedes Gegners gleich sieben minus der Anzahl jener Kartentypen.",
   "aliases": []
  },
  {
@@ -707,7 +707,7 @@
   "type": "ability_word",
   "name_en": "Disappear",
   "name_de": "Disappear",
-  "reminder_en": "",
+  "reminder_en": "At the beginning of your end step, if a permanent left the battlefield under your control this turn, create a 1/1 black Rat creature token and put a +1/+1 counter on Rat King.",
   "reminder_de": "",
   "aliases": []
  },
@@ -722,9 +722,9 @@
  {
   "type": "action",
   "name_en": "Discover",
-  "name_de": "Discover",
-  "reminder_en": "Exile cards from the top of your library until you exile a nonland card with mana value 5 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.",
-  "reminder_de": "",
+  "name_de": "Tue dies nur einmal pro Zug",
+  "reminder_en": "Exile cards from the top of your library until you exile a nonland card with that mana value or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.",
+  "reminder_de": "Schicke Karten oben von deiner Bibliothek ins Exil, bis du eine Nichtland-Karte mit gleichem oder niedrigerem Manabetrag ins Exil schickst. Wirke sie, ohne ihre Manakosten zu bezahlen, oder nimm sie auf deine Hand. Lege den Rest in zufälliger Reihenfolge unter die Bibliothek.",
   "aliases": []
  },
  {
@@ -738,9 +738,9 @@
  {
   "type": "ability",
   "name_en": "Disturb",
-  "name_de": "Disturb",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Aufstören {4}{W}{W}",
+  "reminder_en": "You may cast this card from your graveyard transformed for its disturb cost.",
+  "reminder_de": "Du kannst diese Karte für ihre Aufstören-Kosten transformiert aus deinem Friedhof wirken.",
   "aliases": []
  },
  {
@@ -755,8 +755,8 @@
   "type": "ability_word",
   "name_en": "Domain",
   "name_de": "Domain",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "This spell costs {1} less to cast for each basic land type among lands you control.",
+  "reminder_de": "Dieser Zauberspruch kostet beim Wirken für jeden Standardlandtyp unter den Ländern, die du kontrollierst, {1} weniger.",
   "aliases": []
  },
  {
@@ -819,8 +819,8 @@
   "type": "ability_word",
   "name_en": "Eerie",
   "name_de": "Eerie",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever an enchantment you control enters and whenever you fully unlock a Room, conjure a card named Mothlight Processionist into your hand. Discard that card at the beginning of the next end step.",
+  "reminder_de": "Immer wenn eine Verzauberung unter deiner Kontrolle ins Spiel kommt und immer wenn du einen Raum vollständig entsperrst, wende Überwachen 2 an, falls es das erste Mal ist, dass diese Fähigkeit in diesem Zug verrechnet wird. Falls es das zweite Mal ist, wirft jeder Gegner eine Karte ab. Falls es das dritte Mal ist, bringe eine Kreaturenkarte aus einem Friedhof unter deiner Kontrolle ins Spiel.",
   "aliases": []
  },
  {
@@ -843,8 +843,8 @@
   "type": "ability_word",
   "name_en": "Eminence",
   "name_de": "Eminence",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "As long as The Ur-Dragon is in the command zone or on the battlefield, other Dragon spells you cast cost {1} less to cast.",
+  "reminder_de": "Solange Der Ur-Drache in der Kommandozone oder im Spiel ist, kosten andere Drache-Zaubersprüche, die du wirkst, beim Wirken {1} weniger.",
   "aliases": []
  },
  {
@@ -883,8 +883,8 @@
   "type": "ability_word",
   "name_en": "Enrage",
   "name_de": "Enrage",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever The Incredible Hulk is dealt damage, put a +1/+1 counter on him. If he's attacking, untap him and there is an additional combat phase after this phase.",
+  "reminder_de": "Immer wenn Strong Schaden zugefügt wird, erhältst du drei Verstrahlungsmarken und legst drei +1/+1-Marken auf Strong.",
   "aliases": []
  },
  {
@@ -922,9 +922,9 @@
  {
   "type": "ability",
   "name_en": "Escape",
-  "name_de": "Escape",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "schicke vier andere Karten aus deinem Friedhof ins Exil",
+  "reminder_en": "You may cast this card from your graveyard for its escape cost.",
+  "reminder_de": "Du kannst diese Karte aus deinem Friedhof für ihre Befreiungskosten wirken.",
   "aliases": []
  },
  {
@@ -970,17 +970,17 @@
  {
   "type": "action",
   "name_en": "Exert",
-  "name_de": "sowie er angreift",
-  "reminder_en": "It won't untap during your next untap step.",
+  "name_de": "bringe eine Kreaturenkarte deiner Wahl mit umgewandelten Manakosten von 2 oder weniger aus deinem Friedhof ins Spiel zurück",
+  "reminder_en": "An exerted creature won't untap during your next untap step.",
   "reminder_de": "Eine erschöpfte Kreatur enttappt nicht während deines nächsten Enttappsegments.",
   "aliases": []
  },
  {
   "type": "ability",
   "name_en": "Exhaust",
-  "name_de": "Exhaust",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Lege eine +1/+1-Marke auf diese Kreatur",
+  "reminder_en": "Activate each exhaust ability only once.",
+  "reminder_de": "Aktiviere jede Überstrapazieren-Fähigkeit nur einmal.",
   "aliases": []
  },
  {
@@ -1035,24 +1035,24 @@
   "type": "ability_word",
   "name_en": "Fateful hour",
   "name_de": "Fateful hour",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "If you have 5 or less life, create five of those tokens instead.",
+  "reminder_de": "Solange du 5 Lebenspunkte oder weniger hast, erhalten andere Kreaturen, die du kontrollierst, +2/+2.",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Fateseal",
-  "name_de": "dann mache Schicksal besiegeln 2",
-  "reminder_en": "To fateseal 2, look at the top two cards of an opponent's library, then put any number of them on the bottom of that player's library and the rest on top in any order.",
-  "reminder_de": "Betrachte die obersten zwei Karten der Bibliothek eines deiner Gegner, lege dann eine beliebige Anzahl davon in beliebiger Reihenfolge unter seine Bibliothek und den Rest oben darauf.",
+  "name_de": "kannst du Schicksal besiegeln 1\"",
+  "reminder_en": "To fateseal 1, its controller looks at the top card of an opponent's library, then they may put that card on the bottom of that library.",
+  "reminder_de": "Ihr Beherrscher schaut sich die oberste Karte der Bibliothek eines Gegners an und legt sie dann auf oder unter die Bibliothek zurück.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Fathomless descent",
   "name_de": "Fathomless descent",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Each creature card in your graveyard perpetually gets +X/+X, where X is the number of permanent cards in your graveyard. Then return a creature card from your graveyard to the battlefield.",
+  "reminder_de": "Bringe eine Nichtland-Permanent-Karte deiner Wahl mit Manabetrag kleiner oder gleich der Anzahl an Permanent-Karten in deinem Friedhof aus deinem Friedhof ins Spiel zurück.",
   "aliases": []
  },
  {
@@ -1067,8 +1067,8 @@
   "type": "ability_word",
   "name_en": "Ferocious",
   "name_de": "Ferocious",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "You gain 4 life for each creature you control with power 4 or greater.",
+  "reminder_de": "Du erhältst für jede Kreatur mit Stärke 4 oder mehr, die du kontrollierst, 4 Lebenspunkte dazu.",
   "aliases": []
  },
  {
@@ -1083,8 +1083,8 @@
   "type": "ability",
   "name_en": "Firebend",
   "name_de": "Feuerbändigen",
-  "reminder_en": "Whenever this creature attacks, add {R}{R}. This mana lasts until end of combat.",
-  "reminder_de": "Immer wenn diese Kreatur angreift, erzeuge {RR}. Bis zum Ende des Kampfes verlierst du dieses Mana nicht.",
+  "reminder_en": "",
+  "reminder_de": "",
   "aliases": []
  },
  {
@@ -1131,8 +1131,8 @@
   "type": "ability_word",
   "name_en": "Flurry",
   "name_de": "Flurry",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever you cast your second spell each turn, create a 1/1 white Monk creature token with prowess. You may attach this Equipment to it.",
+  "reminder_de": "Immer wenn du deinen zweiten Zauberspruch innerhalb desselben Zuges wirkst, lege eine Zusammenkunftmarke auf diese Verzauberung. Erzeuge dann für jede Zusammenkunftmarke auf ihr einen 1/1 weißen Mönch-Kreaturenspielstein mit Bravour.",
   "aliases": []
  },
  {
@@ -1173,7 +1173,7 @@
   "type": "ability",
   "name_en": "Forecast",
   "name_de": "Forecast",
-  "reminder_en": "",
+  "reminder_en": "Activate only during your upkeep and only once each turn.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1205,8 +1205,8 @@
   "type": "ability_word",
   "name_en": "Formidable",
   "name_de": "Formidable",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "At the beginning of combat on your turn, if creatures you control have total power 8 or greater, target creature you control gains haste until end of turn. (It can attack and {T} no matter when it came under your control.)",
+  "reminder_de": "Zu Beginn des Kampfes in deinem Zug und falls die Kreaturen, die du kontrollierst, eine Gesamtstärke von 8 oder mehr haben, erhält eine Kreatur deiner Wahl, die du kontrollierst, Eile bis zum Ende des Zuges.",
   "aliases": []
  },
  {
@@ -1245,7 +1245,7 @@
   "type": "ability",
   "name_en": "Fuse",
   "name_de": "Fuse",
-  "reminder_en": "",
+  "reminder_en": "You may cast one or both halves of this card from your hand.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1277,8 +1277,8 @@
   "type": "ability_word",
   "name_en": "Grandeur",
   "name_de": "Grandeur",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Discard another card named Page, Loose Leaf: Reveal cards from the top of your library until you reveal an instant or sorcery card. Put that card into your hand and the rest on the bottom of your library in a random order.",
+  "reminder_de": "Wirf eine andere Karte namens Skoa die Glutmagierin ab, opfere zwei Gebirge: Skoa fügt einem Ziel deiner Wahl 4 Schadenspunkte zu.",
   "aliases": []
  },
  {
@@ -1332,9 +1332,9 @@
  {
   "type": "ability_word",
   "name_en": "Hellbent",
-  "name_de": "solange du keine Karten auf deiner Hand hast",
-  "reminder_en": "It can block or be blocked by only creatures with shadow.",
-  "reminder_de": "Sie kann nur Kreaturen mit Irrealität blocken und nur von ihnen geblockt werden.",
+  "name_de": "Hellbent",
+  "reminder_en": "This creature gets +2/+2 as long as you have no cards in hand.",
+  "reminder_de": "Falls du keine Karten auf der Hand hast, durchsuche deine Bibliothek stattdessen nach einer Karte, nimm sie auf deine Hand und mische danach.",
   "aliases": []
  },
  {
@@ -1349,8 +1349,8 @@
   "type": "ability_word",
   "name_en": "Heroic",
   "name_de": "Heroic",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever you cast a spell that targets this creature, put a +1/+1 counter on this creature.",
+  "reminder_de": "Immer wenn du einen Zauberspruch wirkst, der die Satyr-Hoplitin als Ziel hat, lege eine +1/+1-Marke auf die Satyr-Hoplitin.",
   "aliases": []
  },
  {
@@ -1405,8 +1405,8 @@
   "type": "ability_word",
   "name_en": "Imprint",
   "name_de": "Imprint",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "When this artifact enters, you may exile an instant card with mana value 2 or less from your hand.",
+  "reminder_de": "Wenn diese Kreatur ins Spiel kommt, kannst du eine Nichtspielsteinkreatur deiner Wahl ins Exil schicken.",
   "aliases": []
  },
  {
@@ -1436,9 +1436,9 @@
  {
   "type": "action",
   "name_en": "Incubate",
-  "name_de": "wende Inkubieren 3 an",
-  "reminder_en": "Create an Incubator token with three +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.",
-  "reminder_de": "Erzeuge einen Inkubator-Spielstein mit drei +1/+1-Marken und „{2}: Transformiere dieses Artefakt.\" Er transformiert in eine 0/0 Phyrexianer-Artefaktkreatur.",
+  "name_de": "wobei X gleich dem Manabetrag jenes Zauberspruchs ist",
+  "reminder_en": "Create an Incubator token with X +1/+1 counters on it and \"{2}: Transform this token.\" It transforms into a 0/0 Phyrexian artifact creature.",
+  "reminder_de": "Erzeuge einen Inkubator-Spielstein mit X +1/+1-Marken und „{2}: Transformiere dieses Artefakt.\" Er transformiert in eine 0/0 Phyrexianer-Artefaktkreatur.",
   "aliases": []
  },
  {
@@ -1461,7 +1461,7 @@
   "type": "ability_word",
   "name_en": "Infusion",
   "name_de": "Infusion",
-  "reminder_en": "",
+  "reminder_en": "At the beginning of your second main phase, if you gained life this turn, conjure a card named Bridge from Below into your graveyard.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1477,8 +1477,8 @@
   "type": "ability_word",
   "name_en": "Inspired",
   "name_de": "Inspired",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever this creature becomes untapped, reveal the top card of your library. If it's an artifact, creature, or land card, you may put it onto the battlefield with a manifestation counter on it. That permanent is an enchantment in addition to its other types.",
+  "reminder_de": "Immer wenn die Schülerin der Täuschung enttappt wird, kannst du eine Karte, die kein Land ist, aus deiner Hand abwerfen. Falls du dies tust, durchsuche deine Bibliothek nach einer Karte mit den gleichen umgewandelten Manakosten wie diese Karte, zeige sie offen vor, nimm sie auf deine Hand und mische dann deine Bibliothek.",
   "aliases": []
  },
  {
@@ -1533,8 +1533,8 @@
   "type": "ability_word",
   "name_en": "Join forces",
   "name_de": "Join forces",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Starting with you, each player may pay any amount of mana. Each player draws X cards, where X is the total amount of mana paid this way.",
+  "reminder_de": "Beginnend mit dir kann jeder Spieler eine beliebige Menge Mana bezahlen. Jeder Spieler zieht X Karten, wobei X gleich der Gesamtmenge des auf diese Weise bezahlten Manas ist.",
   "aliases": []
  },
  {
@@ -1565,7 +1565,7 @@
   "type": "ability_word",
   "name_en": "Kinship",
   "name_de": "Kinship",
-  "reminder_en": "",
+  "reminder_en": "At the beginning of your upkeep, you may look at the top card of your library. If it shares a creature type with this creature, you may reveal it. If you do, you may play that card without paying its mana cost.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1581,8 +1581,8 @@
   "type": "ability_word",
   "name_en": "Landfall",
   "name_de": "Landfall",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever a land you control enters, create a 1/1 green Minion creature token named Moloid with \"Whenever this token attacks, you may mill a card.\"",
+  "reminder_de": "Immer wenn ein Land unter deiner Kontrolle ins Spiel kommt, stelle Nachforschungen an. (Erzeuge einen Hinweis-Spielstein. Er ist ein Artefakt mit „{2}, opfere diesen Spielstein: Ziehe eine Karte.\")",
   "aliases": []
  },
  {
@@ -1637,8 +1637,8 @@
   "type": "ability_word",
   "name_en": "Lieutenant",
   "name_de": "Lieutenant",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "At the beginning of combat on your turn, if you control your commander, put a +1/+1 counter on each creature you control.",
+  "reminder_de": "Zu Beginn des Kampfes in deinem Zug und falls du deinen Commander kontrollierst, erzeuge einen 1/1 farblosen Thopter-Artefaktkreaturenspielstein mit Flugfähigkeit. Der Spielstein erhält Eile bis zum Ende des Zuges.",
   "aliases": []
  },
  {
@@ -1653,7 +1653,7 @@
   "type": "ability",
   "name_en": "Living metal",
   "name_de": "Living metal",
-  "reminder_en": "",
+  "reminder_en": "During your turn, this Vehicle is also a creature.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1677,8 +1677,8 @@
   "type": "ability_word",
   "name_en": "Magecraft",
   "name_de": "Magecraft",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever you cast or copy an instant or sorcery spell, create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "reminder_de": "Immer wenn du einen Spontanzauber oder eine Hexerei wirkst oder kopierst, ziehe eine Karte.",
   "aliases": []
  },
  {
@@ -1692,7 +1692,7 @@
  {
   "type": "action",
   "name_en": "Manifest dread",
-  "name_de": "manifestiere das Grauen zweimal",
+  "name_de": "aufdecken",
   "reminder_en": "To manifest dread, look at the top two cards of your library. Put one onto the battlefield face down as a 2/2 creature and the other into your graveyard. Turn it face up any time for its mana cost if it's a creature card.",
   "reminder_de": "Um das Grauen zu manifestieren, schaue dir die obersten zwei Karten deiner Bibliothek an. Lege eine davon auf deinen Friedhof und bringe die andere als eine 2/2 Kreatur verdeckt ins Spiel. Decke sie zu einem beliebigen Zeitpunkt für ihre Manakosten auf, falls es eine Kreaturenkarte ist.",
   "aliases": []
@@ -1700,9 +1700,9 @@
  {
   "type": "ability",
   "name_en": "Max speed",
-  "name_de": "Max speed",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "millt jeder Gegner zwei Karten",
+  "reminder_en": "Each opponent puts the top two cards of their library into their graveyard.",
+  "reminder_de": "Jeder Gegner legt die obersten zwei Karten seiner Bibliothek auf seinen Friedhof.",
   "aliases": []
  },
  {
@@ -1757,16 +1757,16 @@
   "type": "ability_word",
   "name_en": "Metalcraft",
   "name_de": "Metalcraft",
-  "reminder_en": "An artifact with shroud can't be the target of spells or abilities.",
-  "reminder_de": "",
+  "reminder_en": "If you control three or more artifacts, exile that creature.",
+  "reminder_de": "Ausrüstungen, die du kontrollierst, haben Ausrüsten {0}, solange du drei oder mehr Artefakte kontrollierst.",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Mill",
-  "name_de": "Mill",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "wenn du auch einen Spontanzauber spielen könntest",
+  "reminder_en": "For example, if the card's mana cost is {3}{U}{U}{B}, you add {U}{U}{B}.",
+  "reminder_de": "Wenn zum Beispiel die Manakosten der Karte {3}{U}{U}{B} sind, erhöhst du deinen Manavorrat um {U}{U}{B}.",
   "aliases": []
  },
  {
@@ -1805,15 +1805,15 @@
   "type": "ability_word",
   "name_en": "Morbid",
   "name_de": "Morbid",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "That creature gets -13/-13 until end of turn instead if a creature died this turn.",
+  "reminder_de": "Wenn die Wachtänzerin ins Spiel kommt und falls in diesem Zug eine Kreatur gestorben ist, erzeuge einen 2/2 schwarzen Zombie-Kreaturenspielstein.",
   "aliases": []
  },
  {
   "type": "ability",
   "name_en": "More Than Meets the Eye",
   "name_de": "More Than Meets the Eye",
-  "reminder_en": "",
+  "reminder_en": "You may cast this card converted for {2}{W}.",
   "reminder_de": "",
   "aliases": []
  },
@@ -1868,9 +1868,9 @@
  {
   "type": "ability",
   "name_en": "Nightbound",
-  "name_de": "Nightbound",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "Nachtaktiv",
+  "reminder_en": "If a player casts at least two spells during their own turn, it becomes day next turn.",
+  "reminder_de": "Falls ein Spieler in seinem eigenen Zug zwei oder mehr Zaubersprüche wirkt, wird es im nächsten Zug Tag.",
   "aliases": []
  },
  {
@@ -1917,8 +1917,8 @@
   "type": "ability_word",
   "name_en": "Opus",
   "name_de": "Opus",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever you cast an instant or sorcery spell, Phoenix of Iteration perpetually gets +1/+1. If five or more mana was spent to cast that spell, you may exile Phoenix of Iteration, then return it to the battlefield tapped under its owner's control. This ability also triggers if this card is in your graveyard.",
+  "reminder_de": "Bringe jede Kreatur, die weder ein Krake, ein Leviathan, ein Meervolk, ein Oktopus noch eine Schlange ist, auf die Hand ihres Besitzers zurück.",
   "aliases": []
  },
  {
@@ -1941,8 +1941,8 @@
   "type": "ability_word",
   "name_en": "Pack tactics",
   "name_de": "Pack tactics",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever this creature attacks, if you attacked with creatures with total power 6 or greater this combat, create a 1/1 red Goblin creature token that's tapped and attacking.",
+  "reminder_de": "Immer wenn die Werwolf-Rudelführerin angreift und falls du in diesem Kampf mit Kreaturen mit Gesamtstärke 6 oder mehr angegriffen hast, ziehe eine Karte.",
   "aliases": []
  },
  {
@@ -1957,16 +1957,16 @@
   "type": "ability_word",
   "name_en": "Paradox",
   "name_de": "Paradox",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Whenever you cast a spell from anywhere other than your hand, put a +1/+1 counter on target creature.",
+  "reminder_de": "Immer wenn du einen Zauberspruch von irgendwoher außer aus deiner Hand wirkst, stelle Nachforschungen an. (Erzeuge einen Hinweis-Spielstein. Er ist ein Artefakt mit „{2}, opfere dieses Artefakt: Ziehe eine Karte.\")",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Parley",
   "name_de": "Parley",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "{T}: Each player reveals the top card of their library. For each nonland card revealed this way, add {G} and you gain 1 life. Then each player draws a card.",
+  "reminder_de": "{T}: Jeder Spieler deckt die oberste Karte seiner Bibliothek auf. Für jede Nichtland-Karte, die auf diese Weise aufgedeckt wurde, erzeugst du {G} und erhältst 1 Lebenspunkt dazu. Dann zieht jeder Spieler eine Karte.",
   "aliases": []
  },
  {
@@ -1981,7 +1981,7 @@
   "type": "ability",
   "name_en": "Partner with",
   "name_de": "Partner with",
-  "reminder_en": "When this creature enters, target player may put Gorm into their hand from their library, then shuffle.",
+  "reminder_en": "When this creature enters, target player may put Krav into their hand from their library, then shuffle.",
   "reminder_de": "",
   "aliases": []
  },
@@ -2061,16 +2061,16 @@
   "type": "ability",
   "name_en": "Power-up",
   "name_de": "Power-up",
-  "reminder_en": "Activate each power-up ability only once. Reduce the cost by his mana cost if he entered this turn.",
+  "reminder_en": "Activate each power-up ability only once. Reduce the cost by its mana cost if it entered this turn.",
   "reminder_de": "",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Prepared",
-  "name_de": "Prepared",
-  "reminder_en": "Only creatures with prepare spells can become prepared.",
-  "reminder_de": "",
+  "name_de": "wird diese Kreatur vorbereitet",
+  "reminder_en": "While it's prepared, you may cast a copy of its spell. Doing so unprepares it.",
+  "reminder_de": "Während eine Kreatur vorbereitet ist, kannst du eine Kopie ihres Zauberspruchs wirken. Das macht sie unvorbereitet.",
   "aliases": []
  },
  {
@@ -2125,24 +2125,24 @@
   "type": "ability_word",
   "name_en": "Radiance",
   "name_de": "Radiance",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Brightflame deals X damage to target creature and each other creature that shares a color with it. You gain life equal to the damage dealt this way.",
+  "reminder_de": "Die Helle Flamme fügt einer Kreatur deiner Wahl und jeder anderen Kreatur, die mit ihr eine Farbe gemeinsam hat, X Schadenspunkte zu. Du erhältst so viele Lebenspunkte dazu, wie auf diese Weise Schadenspunkte zugefügt wurden.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Raid",
-  "name_de": "Überfall",
-  "reminder_en": "the Fridge",
-  "reminder_de": "auf den Kühlschrank",
+  "name_de": "Raid",
+  "reminder_en": "At the beginning of your end step, if you attacked this turn, create a 1/1 red Goblin creature token.",
+  "reminder_de": "Wenn diese Kreatur ins Spiel kommt und falls du in diesem Zug angegriffen hast, ziehe eine Karte.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Rally",
-  "name_de": "Erzeuge dann für jede Zusammenkunftmarke auf ihr einen 1/1 weißen Mönch-Kreaturenspielstein mit Bravour",
-  "reminder_en": "Whenever you cast a noncreature spell, the token gets +1/+1 until end of turn.",
-  "reminder_de": "Immer wenn du einen Nichtkreatur-Zauberspruch wirkst, erhält der Spielstein +1/+1 bis zum Ende des Zuges.",
+  "name_de": "Rally",
+  "reminder_en": "Whenever this creature or another Ally you control enters, creatures you control get +2/+2 until end of turn.",
+  "reminder_de": "Immer wenn du deinen zweiten Zauberspruch innerhalb desselben Zuges wirkst, lege eine Zusammenkunftmarke auf diese Verzauberung. Erzeuge dann für jede Zusammenkunftmarke auf ihr einen 1/1 weißen Mönch-Kreaturenspielstein mit Bravour.",
   "aliases": []
  },
  {
@@ -2221,8 +2221,8 @@
   "type": "ability_word",
   "name_en": "Renew",
   "name_de": "Renew",
-  "reminder_en": "When this creature enters, target player may put Soulblade Renewer into their hand from their library, then shuffle.",
-  "reminder_de": "",
+  "reminder_en": "{1}{G}, Exile this card from your graveyard: Conjure a duplicate of another target creature card in your graveyard onto the top of your library. The duplicate perpetually gets +1/+1 and gains deathtouch. Activate only as a sorcery.",
+  "reminder_de": "{1}{G}, schicke diese Karte aus deinem Friedhof ins Exil: Lege X +1/+1-Marken auf eine Kreatur deiner Wahl, wobei X gleich der Anzahl an Länderkarten in deinem Friedhof ist. Aktiviere diese Fähigkeit wie eine Hexerei.",
   "aliases": []
  },
  {
@@ -2237,7 +2237,7 @@
   "type": "ability_word",
   "name_en": "Repartee",
   "name_de": "Repartee",
-  "reminder_en": "",
+  "reminder_en": "Whenever you cast an instant or sorcery spell that targets a creature, this creature perpetually gets +1/+1.",
   "reminder_de": "",
   "aliases": []
  },
@@ -2261,7 +2261,7 @@
   "type": "action",
   "name_en": "Reveal",
   "name_de": "Reveal",
-  "reminder_en": "",
+  "reminder_en": "If it has X in its mana cost, X is 0.",
   "reminder_de": "",
   "aliases": []
  },
@@ -2269,8 +2269,8 @@
   "type": "ability_word",
   "name_en": "Revolt",
   "name_de": "Revolt",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",
+  "reminder_de": "Falls in diesem Zug ein Permanent unter deiner Kontrolle das Spiel verlassen hat, zerstöre stattdessen die Kreatur, falls ihr Manabetrag 4 oder weniger ist.",
   "aliases": []
  },
  {
@@ -2292,9 +2292,9 @@
  {
   "type": "action",
   "name_en": "Role token",
-  "name_de": "Role token",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "die du kontrollierst",
+  "reminder_en": "Enchanted creature gets +1/+1 and has ward {1}.",
+  "reminder_de": "Die verzauberte Kreatur erhält +1/+1 und hat Abwehr {1}.",
   "aliases": []
  },
  {
@@ -2341,8 +2341,8 @@
   "type": "ability_word",
   "name_en": "Secret council",
   "name_de": "Secret council",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Each player secretly votes for another player, then those votes are revealed. For each vote an opponent received, Mob Verdict deals 2 damage to that player and each creature that player controls. For each vote you received, draw a card.",
+  "reminder_de": "Jeder Spieler stimmt geheim für einen anderen Spieler, dann werden die Stimmen offenbart. Für jede Stimme, die ein Gegner erhalten hat, fügt die Lynchjustiz jenem Spieler und jeder Kreatur, die er kontrolliert, 2 Schadenspunkte zu. Für jede Stimme, die du erhalten hast, ziehst du eine Karte.",
   "aliases": []
  },
  {
@@ -2412,9 +2412,9 @@
  {
   "type": "ability",
   "name_en": "Solved",
-  "name_de": "Solved",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "kopiere jenen Zauberspruch",
+  "reminder_en": "The copy becomes a token.",
+  "reminder_de": "Die Kopie wird zu einem Spielstein.",
   "aliases": []
  },
  {
@@ -2453,8 +2453,8 @@
   "type": "ability_word",
   "name_en": "Spell mastery",
   "name_de": "Spell mastery",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "If there are two or more instant and/or sorcery cards in your graveyard, untap those lands.",
+  "reminder_de": "Falls sich zwei oder mehr Spontanzauber- und/oder Hexereikarten in deinem Friedhof befinden, fügen die Verheerenden Flammen außerdem dem Beherrscher der Kreatur X Schadenspunkte zu.",
   "aliases": []
  },
  {
@@ -2492,9 +2492,9 @@
  {
   "type": "ability_word",
   "name_en": "Start your engines!",
-  "name_de": "Starte die Motoren",
-  "reminder_en": "If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.",
-  "reminder_de": "Falls du kein Tempo hast, beginnt es bei 1. Es erhöht sich einmal in jedem deiner Züge, wenn ein Gegner Lebenspunkte verliert. Das Maximaltempo ist 4.",
+  "name_de": "Start your engines!",
+  "reminder_en": "",
+  "reminder_de": "",
   "aliases": []
  },
  {
@@ -2517,16 +2517,16 @@
   "type": "ability_word",
   "name_en": "Strive",
   "name_de": "Strive",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "This spell costs {2}{R} more to cast for each target beyond the first.",
+  "reminder_de": "Dieser Zauberspruch kostet beim Wirken für jedes Ziel außer dem ersten {1}{W} mehr.",
   "aliases": []
  },
  {
   "type": "ability",
   "name_en": "Sunburst",
-  "name_de": "Sonneneruption",
-  "reminder_en": "This artifact enters with a charge counter on it for each color of mana spent to cast it.",
-  "reminder_de": "Diese Karte kommt für jede unterschiedliche Manafarbe, die beim Bezahlen ihrer Kosten verwendet wurde, mit einer Ladungsmarke ins Spiel.",
+  "name_de": "Bausteine Sonneneruption",
+  "reminder_en": "This creature enters with a +1/+1 counter on it for each color of mana spent to cast it. When it dies, you may put its +1/+1 counters on target artifact creature.",
+  "reminder_de": "Diese Karte kommt für jede unterschiedliche Manafarbe, die beim Bezahlen ihrer Kosten verwendet wurde, mit einer +1/+1-Marke ins Spiel. Wenn sie auf einen Friedhof gelegt wird, kannst du ihre +1/+1-Marken auf eine Artefaktkreatur deiner Wahl legen.",
   "aliases": []
  },
  {
@@ -2557,14 +2557,14 @@
   "type": "ability_word",
   "name_en": "Survival",
   "name_de": "Survival",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "At the beginning of your second main phase, if Kona is tapped, you may put a permanent card from your hand onto the battlefield.",
+  "reminder_de": "Zu Beginn deiner zweiten Hauptphase und falls Rip, Jägerin der Ausgeburten, getappt ist, decke die obersten X Karten deiner Bibliothek auf, wobei X gleich ihrer Stärke ist. Nimm davon eine beliebige Anzahl an Kreaturen- und/oder Fahrzeug-Karten mit unterschiedlicher Stärke auf deine Hand. Lege den Rest in zufälliger Reihenfolge unter deine Bibliothek.",
   "aliases": []
  },
  {
   "type": "action",
   "name_en": "Suspect",
-  "name_de": "die ein Gegner kontrolliert",
+  "name_de": "Stachle danach alle verdächtigten Kreaturen an",
   "reminder_en": "A suspected creature has menace and can't block.",
   "reminder_de": "Eine verdächtigte Kreatur hat Bedrohlichkeit und kann nicht blocken.",
   "aliases": []
@@ -2597,7 +2597,7 @@
   "type": "ability_word",
   "name_en": "Sweep",
   "name_de": "Sweep",
-  "reminder_en": "",
+  "reminder_en": "Return any number of Swamps you control to their owner's hand. Target player discards a card for each Swamp returned this way.",
   "reminder_de": "",
   "aliases": []
  },
@@ -2621,16 +2621,16 @@
   "type": "ability_word",
   "name_en": "Tempting offer",
   "name_de": "Tempting offer",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Create X 1/1 red Elemental creature tokens with haste. Each opponent may create X 1/1 red Elemental creature tokens with haste. For each opponent who does, create X 1/1 red Elemental creature tokens with haste.",
+  "reminder_de": "Erzeuge X 1/1 rote Elementarwesen-Kreaturenspielsteine mit Eile. Jeder Gegner kann X 1/1 rote Elementarwesen-Kreaturenspielsteine mit Eile erzeugen. Erzeuge für jeden Gegner, der dies tut, X 1/1 rote Elementarwesen-Kreaturenspielsteine mit Eile.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Threshold",
-  "name_de": "Grenzwert Die verzauberte Kreatur kann nicht Ziel von Zaubersprüchen oder Fähigkeiten sein",
-  "reminder_en": "It can't be the target of spells or abilities.",
-  "reminder_de": "Du hast den Grenzwert erreicht, solange sieben oder mehr Karten in deinem Friedhof sind.",
+  "name_de": "Threshold",
+  "reminder_en": "Add {B}{B}{B}{B}{B} instead if there are seven or more cards in your graveyard.",
+  "reminder_de": "Bringe die Karte stattdessen aus deinem Friedhof ins Spiel zurück, falls dein Friedhof sieben oder mehr Karten enthält.",
   "aliases": []
  },
  {
@@ -2644,9 +2644,9 @@
  {
   "type": "action",
   "name_en": "Time Travel",
-  "name_de": "Reise durch die Zeit",
-  "reminder_en": "For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter.",
-  "reminder_de": "Für jede ausgesetzte Karte, die du besitzt, und jede bleibende Karte mit Zeitmarke, die du kontrollierst, kannst du eine Zeitmarke hinzufügen oder entfernen.",
+  "name_de": "Aktiviere diese Fähigkeit wie eine Hexerei",
+  "reminder_en": "For each suspended card you own and each permanent you control with a time counter on it, you may add or remove a time counter. Then do it two more times.",
+  "reminder_de": "Für jede ausgesetzte Karte, die du besitzt, und jede bleibende Karte mit Zeitmarke, die du kontrollierst, kannst du eine Zeitmarke hinzufügen oder entfernen. Dann tue dies noch zweimal.",
   "aliases": []
  },
  {
@@ -2686,9 +2686,9 @@
  {
   "type": "action",
   "name_en": "Transform",
-  "name_de": "Transform",
-  "reminder_en": "",
-  "reminder_de": "",
+  "name_de": "zugefügt würde",
+  "reminder_en": "Only double-faced cards can be transformed.",
+  "reminder_de": "Nur doppelseitige Karten können transformiert werden.",
   "aliases": []
  },
  {
@@ -2831,7 +2831,7 @@
   "type": "ability_word",
   "name_en": "Vivid",
   "name_de": "Vivid",
-  "reminder_en": "",
+  "reminder_en": "Whenever a creature card is put into your hand from your library, it perpetually gets +X/+0, where X is the number of colors among permanents you control.",
   "reminder_de": "",
   "aliases": []
  },
@@ -2839,8 +2839,8 @@
   "type": "ability_word",
   "name_en": "Void",
   "name_de": "Void",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "At the beginning of your end step, if a nonland permanent left the battlefield this turn or a spell was warped this turn, discard a card, then heist target opponent's library.",
+  "reminder_de": "Immer wenn ein Land unter deiner Kontrolle ins Spiel kommt, schaue dir die oberste Karte deiner Bibliothek an. Falls es eine Kreaturenkarte ist, kannst du sie offen vorzeigen und auf deine Hand nehmen. Falls du die Karte nicht auf deine Hand nimmst, kannst du sie auf deinen Friedhof legen.",
   "aliases": []
  },
  {
@@ -2887,16 +2887,16 @@
   "type": "ability_word",
   "name_en": "Will of the council",
   "name_de": "Will of the council",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Starting with you, each player votes for a nonland permanent you don't control. Exile each permanent with the most votes or tied for most votes.",
+  "reminder_de": "Beginnend mit dir stimmt jeder Spieler für ein Nichtland-Permanent, das du nicht kontrollierst. Schicke jedes Permanent mit den meisten Stimmen ins Exil.",
   "aliases": []
  },
  {
   "type": "ability_word",
   "name_en": "Will of the Planeswalkers",
   "name_de": "Will of the Planeswalkers",
-  "reminder_en": "",
-  "reminder_de": "",
+  "reminder_en": "Starting with you, each player votes for planeswalk or chaos. If planeswalk gets more votes, planeswalk. If chaos gets more votes or the vote is tied, chaos ensues.",
+  "reminder_de": "Beginnend mit dir stimmt jeder Spieler für Weltenwandern oder Chaos. Falls Weltenwandern mehr Stimmen erhält, weltenwandere. Bei Gleichstand oder falls Chaos mehr Stimmen erhält, bricht das Chaos herein.",
   "aliases": []
  },
  {
