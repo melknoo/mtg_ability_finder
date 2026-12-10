@@ -5,7 +5,10 @@ import android.text.Editable
 import android.text.TextWatcher
 import android.view.View
 import android.widget.Toast
+import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.abilityfinder.app.databinding.ActivityMainBinding
 import java.util.Locale
@@ -18,9 +21,11 @@ class MainActivity : AppCompatActivity() {
     private var german: Boolean = true
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applyWindowInsets()
 
         all = AbilityRepository.load(this)
         german = Locale.getDefault().language != "en"
@@ -53,6 +58,33 @@ class MainActivity : AppCompatActivity() {
                 applyFilter(binding.searchInput.text?.toString().orEmpty())
                 Toast.makeText(this, R.string.data_updated, Toast.LENGTH_SHORT).show()
             }
+        }
+    }
+
+    /**
+     * Android 15+ (and always from targetSdk 36) draws the app edge-to-edge.
+     * Pad the root by the system bars, display cutout and keyboard so the
+     * search field and list are never hidden behind them.
+     */
+    private fun applyWindowInsets() {
+        val root = binding.root
+        val baseLeft = root.paddingLeft
+        val baseTop = root.paddingTop
+        val baseRight = root.paddingRight
+        val baseBottom = root.paddingBottom
+        ViewCompat.setOnApplyWindowInsetsListener(root) { view, windowInsets ->
+            val insets = windowInsets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or
+                    WindowInsetsCompat.Type.displayCutout() or
+                    WindowInsetsCompat.Type.ime()
+            )
+            view.setPadding(
+                baseLeft + insets.left,
+                baseTop + insets.top,
+                baseRight + insets.right,
+                baseBottom + insets.bottom
+            )
+            WindowInsetsCompat.CONSUMED
         }
     }
 

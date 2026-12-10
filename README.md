@@ -20,6 +20,15 @@ Suche funktioniert in beiden Sprachen; die Daten liegen offline in der App.
 # Ergebnis: app/build/outputs/apk/release/app-release.apk
 ```
 
+Für Google Play wird ein App Bundle hochgeladen:
+
+```bash
+./gradlew bundleRelease
+# Ergebnis: app/build/outputs/bundle/release/app-release.aab
+```
+
+Vor jedem Play-Upload `versionCode` in `app/build.gradle.kts` erhöhen.
+
 > **Keystore:** Signiert wird mit `app/release.keystore` (Passwort
 > `abilityfinder`). Diese Datei ist absichtlich **nicht** im Git (sonst könnte
 > jeder gefälschte Updates signieren). Lege eine Sicherungskopie an — ohne sie
