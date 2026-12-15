@@ -22,8 +22,8 @@ Vor jedem Play-Upload `versionCode` in `app/build.gradle.kts` erhöhen.
 GitHub → **Actions** → **Release AAB** → **Run workflow** (oder einen Tag wie
 `v1.2` pushen). Nach dem Lauf das Artefakt `app-release-aab` herunterladen und
 in der Play Console hochladen. Den Upload-Key holt sich der Workflow aus den
-Repository-Secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`,
-`ANDROID_KEY_ALIAS` und `ANDROID_KEY_PASSWORD`.
+Repository-Secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD` und
+`ANDROID_KEY_PASSWORD` (Alias `upload`).
 
 ### Variante B: lokal
 
