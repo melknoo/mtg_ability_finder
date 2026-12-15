@@ -15,6 +15,8 @@ Suche funktioniert in beiden Sprachen; die Daten liegen offline in der App.
 
 ## Release bauen
 
+Aktueller Stand und nächste Schritte für Google Play: [RELEASE.md](RELEASE.md).
+
 Vor jedem Play-Upload `versionCode` in `app/build.gradle.kts` erhöhen.
 
 ### Variante A: GitHub Actions (von jedem PC aus)
