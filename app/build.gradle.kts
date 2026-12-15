@@ -6,17 +6,52 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-// Signing credentials are kept out of version control. Create a
-// `keystore.properties` file in the project root (see keystore.properties.example)
-// with storeFile/storePassword/keyAlias/keyPassword to produce signed release
-// builds. Without it, release builds are left unsigned.
-val keystorePropsFile = rootProject.file("keystore.properties")
-val keystoreProps = Properties().apply {
-    if (keystorePropsFile.exists()) {
-        keystorePropsFile.inputStream().use { load(it) }
+// Release signing (upload key). Credentials never live in the repo. Sources,
+// first match wins:
+//   1. Env vars ANDROID_KEYSTORE_PATH / ANDROID_KEYSTORE_PASSWORD /
+//      ANDROID_KEY_ALIAS / ANDROID_KEY_PASSWORD (used by GitHub Actions)
+//   2. keystore.properties in the project root
+//   3. ~/.android-keys/abilityfinder/keystore.properties (default on dev PCs)
+// A relative storeFile is resolved against the folder of its properties file.
+// Without any of these, release builds are left unsigned.
+data class ReleaseSigning(
+    val storeFile: File,
+    val storePassword: String,
+    val keyAlias: String,
+    val keyPassword: String,
+)
+
+fun loadReleaseSigning(): ReleaseSigning? {
+    val envPath = System.getenv("ANDROID_KEYSTORE_PATH")
+    if (!envPath.isNullOrBlank()) {
+        val storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD").orEmpty()
+        return ReleaseSigning(
+            storeFile = rootProject.file(envPath),
+            storePassword = storePassword,
+            keyAlias = System.getenv("ANDROID_KEY_ALIAS")?.ifBlank { null } ?: "upload",
+            keyPassword = System.getenv("ANDROID_KEY_PASSWORD")?.ifBlank { null } ?: storePassword,
+        )
     }
+    val propsFile = listOf(
+        rootProject.file("keystore.properties"),
+        File(System.getProperty("user.home"), ".android-keys/abilityfinder/keystore.properties"),
+    ).firstOrNull { it.isFile } ?: return null
+    val props = Properties().apply { propsFile.inputStream().use { load(it) } }
+    val store = File(props.getProperty("storeFile"))
+    return ReleaseSigning(
+        storeFile = if (store.isAbsolute) store else File(propsFile.parentFile, store.path),
+        storePassword = props.getProperty("storePassword"),
+        keyAlias = props.getProperty("keyAlias"),
+        keyPassword = props.getProperty("keyPassword"),
+    )
 }
-val hasSigning = keystorePropsFile.exists()
+
+val releaseSigning = loadReleaseSigning()
+if (releaseSigning == null &&
+    gradle.startParameter.taskNames.any { it.contains("Release", ignoreCase = true) }
+) {
+    logger.warn("WARNING: no upload key found - release build will be UNSIGNED (see README).")
+}
 
 android {
     namespace = "com.abilityfinder.app"
@@ -31,12 +66,12 @@ android {
     }
 
     signingConfigs {
-        if (hasSigning) {
+        if (releaseSigning != null) {
             create("release") {
-                storeFile = rootProject.file(keystoreProps.getProperty("storeFile"))
-                storePassword = keystoreProps.getProperty("storePassword")
-                keyAlias = keystoreProps.getProperty("keyAlias")
-                keyPassword = keystoreProps.getProperty("keyPassword")
+                storeFile = releaseSigning.storeFile
+                storePassword = releaseSigning.storePassword
+                keyAlias = releaseSigning.keyAlias
+                keyPassword = releaseSigning.keyPassword
             }
         }
     }
@@ -49,7 +84,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            if (hasSigning) {
+            if (releaseSigning != null) {
                 signingConfig = signingConfigs.getByName("release")
             }
         }

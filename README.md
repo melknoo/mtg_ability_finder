@@ -13,26 +13,36 @@ Suche funktioniert in beiden Sprachen; die Daten liegen offline in der App.
 - `tools/generate_abilities.py` — erzeugt die JSON aus Scryfall (Build-Zeit).
 - `tools/publish.sh` — neue Daten generieren + veröffentlichen (siehe unten).
 
-## APK bauen
-
-```bash
-./gradlew assembleRelease
-# Ergebnis: app/build/outputs/apk/release/app-release.apk
-```
-
-Für Google Play wird ein App Bundle hochgeladen:
-
-```bash
-./gradlew bundleRelease
-# Ergebnis: app/build/outputs/bundle/release/app-release.aab
-```
+## Release bauen
 
 Vor jedem Play-Upload `versionCode` in `app/build.gradle.kts` erhöhen.
 
-> **Keystore:** Signiert wird mit `app/release.keystore` (Passwort
-> `abilityfinder`). Diese Datei ist absichtlich **nicht** im Git (sonst könnte
-> jeder gefälschte Updates signieren). Lege eine Sicherungskopie an — ohne sie
-> kannst du keine kompatiblen Updates mehr bauen.
+### Variante A: GitHub Actions (von jedem PC aus)
+
+GitHub → **Actions** → **Release AAB** → **Run workflow** (oder einen Tag wie
+`v1.2` pushen). Nach dem Lauf das Artefakt `app-release-aab` herunterladen und
+in der Play Console hochladen. Den Upload-Key holt sich der Workflow aus den
+Repository-Secrets `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`,
+`ANDROID_KEY_ALIAS` und `ANDROID_KEY_PASSWORD`.
+
+### Variante B: lokal
+
+```bash
+./gradlew bundleRelease      # Play: app/build/outputs/bundle/release/app-release.aab
+./gradlew assembleRelease    # APK:  app/build/outputs/apk/release/app-release.apk
+```
+
+Gradle findet den Upload-Key automatisch unter
+`~/.android-keys/abilityfinder/` (`upload.jks` + `keystore.properties`, Vorlage:
+`keystore.properties.example`). Auf einem weiteren PC einfach diesen Ordner an
+dieselbe Stelle kopieren. Alternativ gehen `keystore.properties` im Projekt-Root
+oder die Umgebungsvariablen `ANDROID_KEYSTORE_PATH` / `ANDROID_KEYSTORE_PASSWORD` /
+`ANDROID_KEY_ALIAS` / `ANDROID_KEY_PASSWORD`.
+
+> **Upload-Key sichern!** Der Ordner `~/.android-keys/abilityfinder/` gehört in
+> einen Passwortmanager o. ä. Er ist absichtlich **nicht** im Git (sonst könnte
+> jeder Updates signieren). Geht er verloren, hilft nur ein Upload-Key-Reset in
+> der Play Console (App-Signatur → „Zurücksetzung anfordern“).
 
 ## Neue Sets / neue Keywords
 
